@@ -139,6 +139,18 @@ def get_day_tabs(soup: BeautifulSoup) -> list[dict]:
     return days
 
 
+def single_day_date(soup: BeautifulSoup) -> str | None:
+    """
+    A one-day tournament has no day tabs: its schedule is right on the /Matches page,
+    under a heading like "Saturday, December 12, 2026". Returns "20261212" or None.
+    """
+    sub = soup.select_one("h3.module__title span.module__title-sub")
+    try:
+        return datetime.strptime(sub.get_text(strip=True), "%A, %B %d, %Y").strftime("%Y%m%d")
+    except (AttributeError, ValueError):
+        return None
+
+
 # ---------------------------------------------------------------------------
 # Parsing helpers
 # ---------------------------------------------------------------------------
@@ -321,14 +333,17 @@ def scrape_day(
     date_val: str,
     player_id_to_info: dict[str, dict],
     existing_complete_ids: set[str],
+    soup: BeautifulSoup | None = None,
 ) -> tuple[list[dict], bool, list[dict]]:
     """
     Fetch one day's matches. Returns (new_or_updated_matches, day_is_complete, placeholders).
     Skips match IDs already in existing_complete_ids (they have a result).
     day_is_complete is True when every match on the page has a result.
     placeholders: undecided playoff matches ("A1 #1" vs "A2 #1"), see parse_placeholder_card.
+    soup: an already-fetched page (one-day tournaments); day_url is then not fetched.
     """
-    soup = get_soup(day_url, session)
+    if soup is None:
+        soup = get_soup(day_url, session)
     new_matches: list[dict] = []
     placeholders: list[dict] = []
     total = 0
@@ -758,6 +773,11 @@ def scrape_one_tournament(tournament: dict, session: requests.Session) -> None:
     print("  Fetching day tabs...")
     matches_soup = get_soup(matches_url, session)
     day_tabs = get_day_tabs(matches_soup)
+    if not day_tabs:
+        # One-day tournament: no tabs, the day's schedule is on the page itself
+        only_day = single_day_date(matches_soup)
+        if only_day:
+            day_tabs = [{"date": only_day, "url": matches_url, "soup": matches_soup}]
     print(f"  Days: {[d['date'] for d in day_tabs]}")
 
     # 5. Scrape each non-complete day
@@ -771,9 +791,11 @@ def scrape_one_tournament(tournament: dict, session: requests.Session) -> None:
             print(f"  Day {date_val}: already complete — skipping")
             continue
         print(f"  Day {date_val}: scraping...")
-        time.sleep(REQUEST_DELAY)
+        if "soup" not in day:
+            time.sleep(REQUEST_DELAY)
         new_matches, day_complete, placeholders = scrape_day(
-            session, day["url"], date_val, player_id_to_info, existing_complete_ids
+            session, day["url"], date_val, player_id_to_info, existing_complete_ids,
+            soup=day.get("soup"),
         )
         print(f"    {len(new_matches)} new/updated matches  complete={day_complete}"
               f"  undecided playoff matches={len(placeholders)}")
