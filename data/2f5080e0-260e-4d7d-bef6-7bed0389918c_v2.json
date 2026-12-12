@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T11:05:23.768357+00:00",
-  "last_changed": "Saturday, December 12, 2026 11:04 AM GMT",
+  "last_updated": "2026-12-12T11:10:39.374194+00:00",
+  "last_changed": "Saturday, December 12, 2026 11:10 AM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -678,8 +678,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              12
+            ],
+            [
+              15,
+              4
+            ]
+          ],
+          "winner": "side_a",
           "draw": "21"
         },
         {
@@ -9821,14 +9830,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-14",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-0",
+          "points": "60-30",
+          "pts": 2
         },
         {
           "pos": 2,
@@ -9855,17 +9864,17 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "1-2",
-          "points": "42-46",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "1-4",
+          "points": "58-76",
           "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 3
     },
     "22": {
       "name": "U13 KVK Einliða - U13 KVK Einliða C2",
