@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T15:20:30.565131+00:00",
-  "last_changed": "Saturday, December 12, 2026 3:19 PM GMT",
+  "last_updated": "2026-12-12T15:25:22.807959+00:00",
+  "last_changed": "Saturday, December 12, 2026 3:23 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -3379,30 +3379,6 @@
           "draw": "16"
         },
         {
-          "id": "80e821c19b866d65",
-          "time": "Sat 12/12/2026 3:00 PM",
-          "round": "Round 3",
-          "event": "U15/U17 KVK Einliða - U15/U17 KVK Einliða D",
-          "type": "singles",
-          "our_players": [
-            "Hang Thanh Nguyen"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Sóldís Ósk Haraldsdóttir"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "28"
-        },
-        {
           "id": "36f22d6bbf292dcd",
           "time": "Sat 12/12/2026 3:00 PM",
           "round": "Round 3",
@@ -3434,6 +3410,39 @@
           ],
           "winner": "side_a",
           "draw": "15"
+        },
+        {
+          "id": "80e821c19b866d65",
+          "time": "Sat 12/12/2026 3:00 PM",
+          "round": "Round 3",
+          "event": "U15/U17 KVK Einliða - U15/U17 KVK Einliða D",
+          "type": "singles",
+          "our_players": [
+            "Hang Thanh Nguyen"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Sóldís Ósk Haraldsdóttir"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [
+            [
+              7,
+              15
+            ],
+            [
+              9,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "28"
         },
         {
           "id": "bd4ff56714f3edf9",
@@ -3503,8 +3512,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              12
+            ],
+            [
+              15,
+              10
+            ]
+          ],
+          "winner": "side_a",
           "draw": "17"
         },
         {
@@ -9452,8 +9470,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              7
+            ],
+            [
+              15,
+              9
+            ]
+          ],
+          "winner": "side_a",
           "draw": "28"
         },
         {
@@ -9476,8 +9503,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              12,
+              15
+            ],
+            [
+              10,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "17"
         },
         {
@@ -11474,14 +11510,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 2,
-          "won": 0,
+          "played": 3,
+          "won": 1,
           "drawn": 0,
           "lost": 2,
-          "matches": "0-2",
-          "games": "1-4",
-          "points": "59-76",
-          "pts": 0
+          "matches": "1-2",
+          "games": "3-4",
+          "points": "89-98",
+          "pts": 1
         },
         {
           "pos": 4,
@@ -11491,17 +11527,17 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 2,
+          "played": 3,
           "won": 0,
           "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "36-60",
+          "lost": 3,
+          "matches": "0-3",
+          "games": "0-6",
+          "points": "58-90",
           "pts": 0
         }
       ],
-      "finished": 4
+      "finished": 5
     },
     "23": {
       "name": "U13 KVK Einliða - U13 KVK Einliða PLAYOFF",
@@ -12268,14 +12304,14 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 2,
-          "won": 1,
+          "played": 3,
+          "won": 2,
           "drawn": 0,
           "lost": 1,
-          "matches": "1-1",
-          "games": "3-3",
-          "points": "85-90",
-          "pts": 1
+          "matches": "2-1",
+          "games": "5-3",
+          "points": "115-106",
+          "pts": 2
         },
         {
           "pos": 3,
@@ -12302,17 +12338,17 @@
           "teams": [
             "TBR"
           ],
-          "played": 2,
+          "played": 3,
           "won": 0,
           "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "46-63",
+          "lost": 3,
+          "matches": "0-3",
+          "games": "0-6",
+          "points": "62-93",
           "pts": 0
         }
       ],
-      "finished": 5
+      "finished": 6
     },
     "29": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða E",
