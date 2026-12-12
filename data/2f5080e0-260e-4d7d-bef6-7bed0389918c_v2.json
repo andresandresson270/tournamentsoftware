@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T09:20:31.148465+00:00",
-  "last_changed": "Saturday, December 12, 2026 9:20 AM GMT",
+  "last_updated": "2026-12-12T09:25:27.384787+00:00",
+  "last_changed": "Saturday, December 12, 2026 9:25 AM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -2664,6 +2664,39 @@
           "draw": "27"
         },
         {
+          "id": "059dba10f322ebbc",
+          "time": "Sat 12/12/2026 9:00 AM",
+          "round": "Round 1",
+          "event": "U13 KVK Einliða - U13 KVK Einliða D",
+          "type": "singles",
+          "our_players": [
+            "Una Bríet Daníelsdóttir"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Sóldís Eva Sigurðardóttir"
+          ],
+          "opponent_player_teams": [
+            "Hamar"
+          ],
+          "opponent_team": "Hamar",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              7
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "20"
+        },
+        {
           "id": "fe8a620679f8f4e1",
           "time": "Sat 12/12/2026 9:00 AM",
           "round": "Round 1",
@@ -2731,42 +2764,18 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "22"
-        },
-        {
-          "id": "059dba10f322ebbc",
-          "time": "Sat 12/12/2026 9:00 AM",
-          "round": "Round 1",
-          "event": "U13 KVK Einliða - U13 KVK Einliða D",
-          "type": "singles",
-          "our_players": [
-            "Una Bríet Daníelsdóttir"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Sóldís Eva Sigurðardóttir"
-          ],
-          "opponent_player_teams": [
-            "Hamar"
-          ],
-          "opponent_team": "Hamar",
-          "result": "",
           "result_games": [
             [
-              15,
-              4
+              6,
+              15
             ],
             [
-              15,
-              7
+              12,
+              15
             ]
           ],
-          "winner": "side_a",
-          "draw": "20"
+          "winner": "side_b",
+          "draw": "22"
         },
         {
           "id": "705f8429a7c39ed5",
@@ -2788,8 +2797,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              7
+            ],
+            [
+              15,
+              4
+            ]
+          ],
+          "winner": "side_a",
           "draw": "24"
         },
         {
@@ -4867,8 +4885,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "winner": "side_a",
           "draw": "22"
         },
         {
@@ -4891,8 +4918,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              7,
+              15
+            ],
+            [
+              4,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "24"
         },
         {
@@ -5610,30 +5646,6 @@
           "draw": "13"
         },
         {
-          "id": "8b2fd08a3e91123d",
-          "time": "Sat 12/12/2026 9:00 AM",
-          "round": "Round 1",
-          "event": "U13 KVK Einliða - U13 KVK Einliða B",
-          "type": "singles",
-          "our_players": [
-            "Elísabet Pàla Bjarkadóttir"
-          ],
-          "our_player_teams": [
-            "Hamar"
-          ],
-          "opponent_players": [
-            "Gerður Schmidt Víkingsdóttir"
-          ],
-          "opponent_player_teams": [
-            "BH"
-          ],
-          "opponent_team": "BH",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "19"
-        },
-        {
           "id": "059dba10f322ebbc",
           "time": "Sat 12/12/2026 9:00 AM",
           "round": "Round 1",
@@ -5665,6 +5677,30 @@
           ],
           "winner": "side_b",
           "draw": "20"
+        },
+        {
+          "id": "8b2fd08a3e91123d",
+          "time": "Sat 12/12/2026 9:00 AM",
+          "round": "Round 1",
+          "event": "U13 KVK Einliða - U13 KVK Einliða B",
+          "type": "singles",
+          "our_players": [
+            "Elísabet Pàla Bjarkadóttir"
+          ],
+          "our_player_teams": [
+            "Hamar"
+          ],
+          "opponent_players": [
+            "Gerður Schmidt Víkingsdóttir"
+          ],
+          "opponent_player_teams": [
+            "BH"
+          ],
+          "opponent_team": "BH",
+          "result": "",
+          "result_games": [],
+          "winner": null,
+          "draw": "19"
         },
         {
           "id": "308d6d219dfb6df4",
@@ -8925,6 +8961,23 @@
         {
           "pos": 1,
           "players": [
+            "Hrafney Tinna Kolbeinsdóttir"
+          ],
+          "teams": [
+            "BH"
+          ],
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-18",
+          "pts": 1
+        },
+        {
+          "pos": 2,
+          "players": [
             "Elva Egelund"
           ],
           "teams": [
@@ -8940,41 +8993,24 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 3,
           "players": [
             "Yaroslava Bahmet"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
-          "players": [
-            "Hrafney Tinna Kolbeinsdóttir"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "18-30",
           "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 1
     },
     "20": {
       "name": "U13 KVK Einliða - U13 KVK Einliða D",
@@ -9054,17 +9090,17 @@
           "teams": [
             "TBR"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-11",
+          "pts": 1
         },
         {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Magdalena Sigurjónsdóttir"
           ],
@@ -9081,7 +9117,7 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Saga Indriðadóttir"
           ],
@@ -9098,24 +9134,24 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 4,
           "players": [
             "Þóra Kristín Þórisdóttir"
           ],
           "teams": [
             "BH"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "11-30",
           "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 1
     },
     "25": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða A",
