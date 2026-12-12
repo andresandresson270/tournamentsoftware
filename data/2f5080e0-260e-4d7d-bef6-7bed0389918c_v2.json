@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T14:50:37.391304+00:00",
-  "last_changed": "Saturday, December 12, 2026 2:50 PM GMT",
+  "last_updated": "2026-12-12T15:00:52.305905+00:00",
+  "last_changed": "Saturday, December 12, 2026 2:57 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -3072,8 +3072,21 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              13
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              15,
+              6
+            ]
+          ],
+          "winner": "side_a",
           "draw": "14"
         },
         {
@@ -3146,8 +3159,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              8,
+              15
+            ],
+            [
+              4,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "29"
         },
         {
@@ -3194,8 +3216,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              5
+            ],
+            [
+              15,
+              9
+            ]
+          ],
+          "winner": "side_a",
           "draw": "27"
         },
         {
@@ -3242,8 +3273,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              12,
+              15
+            ],
+            [
+              11,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "7"
         },
         {
@@ -6038,8 +6078,21 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              13,
+              15
+            ],
+            [
+              15,
+              10
+            ],
+            [
+              6,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "14"
         },
         {
@@ -6111,8 +6164,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              8
+            ],
+            [
+              15,
+              4
+            ]
+          ],
+          "winner": "side_a",
           "draw": "29"
         },
         {
@@ -6135,8 +6197,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              5,
+              15
+            ],
+            [
+              9,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "27"
         },
         {
@@ -10480,39 +10551,39 @@
         {
           "pos": 3,
           "players": [
-            "Khanh Gia Le"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 2,
-          "won": 0,
-          "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "41-60",
-          "pts": 0
-        },
-        {
-          "pos": 4,
-          "players": [
             "Baldur Gísli Sigurjónsson"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 2,
-          "won": 0,
+          "played": 3,
+          "won": 1,
           "drawn": 0,
           "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "32-60",
+          "matches": "1-2",
+          "games": "2-4",
+          "points": "62-83",
+          "pts": 1
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Khanh Gia Le"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "matches": "0-3",
+          "games": "0-6",
+          "points": "64-90",
           "pts": 0
         }
       ],
-      "finished": 4
+      "finished": 5
     },
     "11": {
       "name": "U15 KK Einliða - U15 KK Einliða B",
@@ -11033,35 +11104,35 @@
         {
           "pos": 2,
           "players": [
-            "Sölvi Leó Sigfússon"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 2,
-          "won": 1,
-          "drawn": 0,
-          "lost": 1,
-          "matches": "1-1",
-          "games": "3-2",
-          "points": "77-72",
-          "pts": 1
-        },
-        {
-          "pos": 3,
-          "players": [
             "Christian Stefán Hover"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 2,
-          "won": 1,
+          "played": 3,
+          "won": 2,
           "drawn": 0,
           "lost": 1,
-          "matches": "1-1",
-          "games": "2-2",
-          "points": "51-51",
+          "matches": "2-1",
+          "games": "4-3",
+          "points": "91-85",
+          "pts": 2
+        },
+        {
+          "pos": 3,
+          "players": [
+            "Sölvi Leó Sigfússon"
+          ],
+          "teams": [
+            "BH"
+          ],
+          "played": 3,
+          "won": 1,
+          "drawn": 0,
+          "lost": 2,
+          "matches": "1-2",
+          "games": "4-4",
+          "points": "111-112",
           "pts": 1
         },
         {
@@ -11082,7 +11153,7 @@
           "pts": 0
         }
       ],
-      "finished": 5
+      "finished": 6
     },
     "15": {
       "name": "U17 KK Einliða - U17 KK Einliða C",
@@ -11973,14 +12044,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 2,
-          "won": 2,
+          "played": 3,
+          "won": 3,
           "drawn": 0,
           "lost": 0,
-          "matches": "2-0",
-          "games": "4-0",
-          "points": "62-38",
-          "pts": 2
+          "matches": "3-0",
+          "games": "6-0",
+          "points": "92-52",
+          "pts": 3
         },
         {
           "pos": 2,
@@ -11990,13 +12061,13 @@
           "teams": [
             "BH"
           ],
-          "played": 2,
+          "played": 3,
           "won": 2,
           "drawn": 0,
-          "lost": 0,
-          "matches": "2-0",
-          "games": "4-1",
-          "points": "71-59",
+          "lost": 1,
+          "matches": "2-1",
+          "games": "4-3",
+          "points": "85-89",
           "pts": 2
         },
         {
@@ -12051,7 +12122,7 @@
           "pts": 0
         }
       ],
-      "finished": 6
+      "finished": 7
     },
     "28": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða D",
@@ -12160,6 +12231,23 @@
         {
           "pos": 2,
           "players": [
+            "Hafdís Sara Bragadóttir"
+          ],
+          "teams": [
+            "BH"
+          ],
+          "played": 3,
+          "won": 2,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "2-1",
+          "games": "4-2",
+          "points": "84-49",
+          "pts": 2
+        },
+        {
+          "pos": 3,
+          "players": [
             "Emilíanna Katrín Eysteinsdóttir"
           ],
           "teams": [
@@ -12175,23 +12263,6 @@
           "pts": 2
         },
         {
-          "pos": 3,
-          "players": [
-            "Hafdís Sara Bragadóttir"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 2,
-          "won": 1,
-          "drawn": 0,
-          "lost": 1,
-          "matches": "1-1",
-          "games": "2-2",
-          "points": "54-37",
-          "pts": 1
-        },
-        {
           "pos": 4,
           "players": [
             "Emilía Ebba Björnsdóttir"
@@ -12199,13 +12270,13 @@
           "teams": [
             "TBR"
           ],
-          "played": 2,
+          "played": 3,
           "won": 1,
           "drawn": 0,
-          "lost": 1,
-          "matches": "1-1",
-          "games": "2-2",
-          "points": "48-45",
+          "lost": 2,
+          "matches": "1-2",
+          "games": "2-4",
+          "points": "60-75",
           "pts": 1
         },
         {
@@ -12226,7 +12297,7 @@
           "pts": 0
         }
       ],
-      "finished": 6
+      "finished": 7
     }
   }
 }
