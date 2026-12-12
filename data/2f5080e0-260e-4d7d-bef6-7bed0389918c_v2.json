@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T13:55:29.340817+00:00",
-  "last_changed": "Saturday, December 12, 2026 1:52 PM GMT",
+  "last_updated": "2026-12-12T14:05:27.076959+00:00",
+  "last_changed": "Saturday, December 12, 2026 2:04 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -2409,6 +2409,39 @@
           "walkover": true
         },
         {
+          "id": "0204822fd9531d2c",
+          "time": "Sat 12/12/2026 1:40 PM",
+          "round": "Round 1",
+          "event": "U19 KK Einliða - U19 KK Einliða A",
+          "type": "singles",
+          "our_players": [
+            "Magnús Bjarki Láruson"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Grímur Freyr Björnsson"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              10
+            ],
+            [
+              15,
+              9
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "17"
+        },
+        {
           "id": "7e2234125e22e842",
           "time": "Sat 12/12/2026 1:40 PM",
           "round": "Round 2",
@@ -2452,8 +2485,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              6,
+              15
+            ],
+            [
+              10,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "16"
         },
         {
@@ -2479,39 +2521,6 @@
           "result_games": [],
           "winner": null,
           "draw": "7"
-        },
-        {
-          "id": "0204822fd9531d2c",
-          "time": "Sat 12/12/2026 1:40 PM",
-          "round": "Round 1",
-          "event": "U19 KK Einliða - U19 KK Einliða A",
-          "type": "singles",
-          "our_players": [
-            "Magnús Bjarki Láruson"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Grímur Freyr Björnsson"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [
-            [
-              15,
-              10
-            ],
-            [
-              15,
-              9
-            ]
-          ],
-          "winner": "side_a",
-          "draw": "17"
         },
         {
           "id": "e95afd50f17b4b85",
@@ -2557,8 +2566,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              11
+            ],
+            [
+              15,
+              13
+            ]
+          ],
+          "winner": "side_a",
           "draw": "26"
         },
         {
@@ -8766,30 +8784,6 @@
           "walkover": true
         },
         {
-          "id": "7e2234125e22e842",
-          "time": "Sat 12/12/2026 1:40 PM",
-          "round": "Round 2",
-          "event": "U17 KK Einliða - U17 KK Einliða C",
-          "type": "singles",
-          "our_players": [
-            "Egill Orri Ström Ólafsson"
-          ],
-          "our_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_players": [
-            "Mitar Pusic"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "15"
-        },
-        {
           "id": "0204822fd9531d2c",
           "time": "Sat 12/12/2026 1:40 PM",
           "round": "Round 1",
@@ -8821,6 +8815,30 @@
           ],
           "winner": "side_b",
           "draw": "17"
+        },
+        {
+          "id": "7e2234125e22e842",
+          "time": "Sat 12/12/2026 1:40 PM",
+          "round": "Round 2",
+          "event": "U17 KK Einliða - U17 KK Einliða C",
+          "type": "singles",
+          "our_players": [
+            "Egill Orri Ström Ólafsson"
+          ],
+          "our_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_players": [
+            "Mitar Pusic"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [],
+          "winner": null,
+          "draw": "15"
         },
         {
           "id": "359dc8a778d41dfb",
@@ -10891,35 +10909,35 @@
         {
           "pos": 1,
           "players": [
-            "Krzysztof Wójcik"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 1,
-          "won": 1,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-9",
-          "pts": 1
-        },
-        {
-          "pos": 1,
-          "players": [
             "Huy Hoang Pham"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-9",
+          "matches": "2-0",
+          "games": "4-0",
+          "points": "60-25",
+          "pts": 2
+        },
+        {
+          "pos": 2,
+          "players": [
+            "Krzysztof Wójcik"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "1-1",
+          "games": "2-2",
+          "points": "46-39",
           "pts": 1
         },
         {
@@ -10957,7 +10975,7 @@
           "pts": 0
         }
       ],
-      "finished": 3
+      "finished": 4
     },
     "17": {
       "name": "U19 KK Einliða - U19 KK Einliða A",
@@ -11611,14 +11629,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-16",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-0",
+          "points": "60-40",
+          "pts": 2
         },
         {
           "pos": 2,
@@ -11628,13 +11646,13 @@
           "teams": [
             "TBR"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "24-30",
           "pts": 0
         },
         {
@@ -11672,7 +11690,7 @@
           "pts": 0
         }
       ],
-      "finished": 4
+      "finished": 5
     },
     "27": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða C",
