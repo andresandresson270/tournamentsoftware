@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T15:25:22.807959+00:00",
-  "last_changed": "Saturday, December 12, 2026 3:23 PM GMT",
+  "last_updated": "2026-12-12T15:30:39.582552+00:00",
+  "last_changed": "Saturday, December 12, 2026 3:28 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -3445,54 +3445,6 @@
           "draw": "28"
         },
         {
-          "id": "bd4ff56714f3edf9",
-          "time": "Sat 12/12/2026 3:00 PM",
-          "round": "Round 3",
-          "event": "U17 KK Einliða - U17 KK Einliða D",
-          "type": "singles",
-          "our_players": [
-            "Krzysztof Wójcik"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Aron Lindberg Jónasson"
-          ],
-          "opponent_player_teams": [
-            "BH"
-          ],
-          "opponent_team": "BH",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "16"
-        },
-        {
-          "id": "ab9210712da5c5cf",
-          "time": "Sat 12/12/2026 3:00 PM",
-          "round": "Round 3",
-          "event": "U19 KK Einliða - U19 KK Einliða A",
-          "type": "singles",
-          "our_players": [
-            "Ástþór Gauti Þorvaldsson"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Magnús Bjarki Láruson"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "17"
-        },
-        {
           "id": "11874cf72079f829",
           "time": "Sat 12/12/2026 3:00 PM",
           "round": "Round 3",
@@ -3523,6 +3475,80 @@
             ]
           ],
           "winner": "side_a",
+          "draw": "17"
+        },
+        {
+          "id": "bd4ff56714f3edf9",
+          "time": "Sat 12/12/2026 3:00 PM",
+          "round": "Round 3",
+          "event": "U17 KK Einliða - U17 KK Einliða D",
+          "type": "singles",
+          "our_players": [
+            "Krzysztof Wójcik"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Aron Lindberg Jónasson"
+          ],
+          "opponent_player_teams": [
+            "BH"
+          ],
+          "opponent_team": "BH",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              10
+            ],
+            [
+              14,
+              16
+            ],
+            [
+              9,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "16"
+        },
+        {
+          "id": "ab9210712da5c5cf",
+          "time": "Sat 12/12/2026 3:00 PM",
+          "round": "Round 3",
+          "event": "U19 KK Einliða - U19 KK Einliða A",
+          "type": "singles",
+          "our_players": [
+            "Ástþór Gauti Þorvaldsson"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Magnús Bjarki Láruson"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [
+            [
+              8,
+              15
+            ],
+            [
+              15,
+              12
+            ],
+            [
+              12,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "17"
         },
         {
@@ -6446,8 +6472,21 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              10,
+              15
+            ],
+            [
+              16,
+              14
+            ],
+            [
+              15,
+              9
+            ]
+          ],
+          "winner": "side_a",
           "draw": "16"
         },
         {
@@ -11409,35 +11448,35 @@
         {
           "pos": 2,
           "players": [
-            "Krzysztof Wójcik"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 2,
-          "won": 1,
-          "drawn": 0,
-          "lost": 1,
-          "matches": "1-1",
-          "games": "2-2",
-          "points": "46-39",
-          "pts": 1
-        },
-        {
-          "pos": 3,
-          "players": [
             "Aron Lindberg Jónasson"
           ],
           "teams": [
             "BH"
           ],
-          "played": 2,
-          "won": 1,
+          "played": 3,
+          "won": 2,
           "drawn": 0,
           "lost": 1,
-          "matches": "1-1",
-          "games": "2-2",
-          "points": "39-43",
+          "matches": "2-1",
+          "games": "4-3",
+          "points": "80-81",
+          "pts": 2
+        },
+        {
+          "pos": 3,
+          "players": [
+            "Krzysztof Wójcik"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 3,
+          "won": 1,
+          "drawn": 0,
+          "lost": 2,
+          "matches": "1-2",
+          "games": "3-4",
+          "points": "84-80",
           "pts": 1
         },
         {
@@ -11458,7 +11497,7 @@
           "pts": 0
         }
       ],
-      "finished": 5
+      "finished": 6
     },
     "17": {
       "name": "U19 KK Einliða - U19 KK Einliða A",
@@ -11476,14 +11515,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 2,
-          "won": 2,
+          "played": 3,
+          "won": 3,
           "drawn": 0,
           "lost": 0,
-          "matches": "2-0",
-          "games": "4-0",
-          "points": "60-42",
-          "pts": 2
+          "matches": "3-0",
+          "games": "6-1",
+          "points": "102-77",
+          "pts": 3
         },
         {
           "pos": 2,
@@ -11493,13 +11532,13 @@
           "teams": [
             "TBR"
           ],
-          "played": 2,
+          "played": 3,
           "won": 2,
           "drawn": 0,
-          "lost": 0,
-          "matches": "2-0",
-          "games": "4-1",
-          "points": "76-53",
+          "lost": 1,
+          "matches": "2-1",
+          "games": "5-3",
+          "points": "111-95",
           "pts": 2
         },
         {
@@ -11537,7 +11576,7 @@
           "pts": 0
         }
       ],
-      "finished": 5
+      "finished": 6
     },
     "23": {
       "name": "U13 KVK Einliða - U13 KVK Einliða PLAYOFF",
