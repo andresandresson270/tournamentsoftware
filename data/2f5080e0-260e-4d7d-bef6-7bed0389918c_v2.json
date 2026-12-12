@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T12:05:24.906352+00:00",
-  "last_changed": "Saturday, December 12, 2026 12:04 PM GMT",
+  "last_updated": "2026-12-12T12:10:31.913262+00:00",
+  "last_changed": "Saturday, December 12, 2026 12:09 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -1274,8 +1274,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              13
+            ]
+          ],
+          "winner": "side_a",
           "draw": "3"
         },
         {
@@ -4472,30 +4481,6 @@
           "draw": "12"
         },
         {
-          "id": "27aba0edc6d63856",
-          "time": "Sat 12/12/2026 11:40 AM",
-          "round": "Round 3",
-          "event": "U15 KK Einliða - U15 KK Einliða D",
-          "type": "singles",
-          "our_players": [
-            "Benedikt White"
-          ],
-          "our_player_teams": [
-            "BH"
-          ],
-          "opponent_players": [
-            "Kristinn Ólafur Hreiðarsson"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "10"
-        },
-        {
           "id": "f1cd52b923180b12",
           "time": "Sat 12/12/2026 11:40 AM",
           "round": "Round 3",
@@ -4531,6 +4516,43 @@
           ],
           "winner": "side_b",
           "draw": "8"
+        },
+        {
+          "id": "27aba0edc6d63856",
+          "time": "Sat 12/12/2026 11:40 AM",
+          "round": "Round 3",
+          "event": "U15 KK Einliða - U15 KK Einliða D",
+          "type": "singles",
+          "our_players": [
+            "Benedikt White"
+          ],
+          "our_player_teams": [
+            "BH"
+          ],
+          "opponent_players": [
+            "Kristinn Ólafur Hreiðarsson"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [
+            [
+              13,
+              15
+            ],
+            [
+              15,
+              7
+            ],
+            [
+              16,
+              14
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "10"
         },
         {
           "id": "e46ebe3dbe052f92",
@@ -7524,6 +7546,43 @@
           "draw": "12"
         },
         {
+          "id": "f1cd52b923180b12",
+          "time": "Sat 12/12/2026 11:40 AM",
+          "round": "Round 3",
+          "event": "U15 KK Einliða - U15 KK Einliða E",
+          "type": "singles",
+          "our_players": [
+            "Hlynur Daníelsson"
+          ],
+          "our_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_players": [
+            "Arnar Gauti Kristinsson"
+          ],
+          "opponent_player_teams": [
+            "BH"
+          ],
+          "opponent_team": "BH",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              11
+            ],
+            [
+              9,
+              15
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "8"
+        },
+        {
           "id": "cdce55e738cce2c4",
           "time": "Sat 12/12/2026 11:40 AM",
           "round": "Round 3",
@@ -7567,46 +7626,22 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "10"
-        },
-        {
-          "id": "f1cd52b923180b12",
-          "time": "Sat 12/12/2026 11:40 AM",
-          "round": "Round 3",
-          "event": "U15 KK Einliða - U15 KK Einliða E",
-          "type": "singles",
-          "our_players": [
-            "Hlynur Daníelsson"
-          ],
-          "our_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_players": [
-            "Arnar Gauti Kristinsson"
-          ],
-          "opponent_player_teams": [
-            "BH"
-          ],
-          "opponent_team": "BH",
-          "result": "",
           "result_games": [
             [
               15,
-              11
+              13
             ],
             [
-              9,
+              7,
               15
             ],
             [
-              15,
-              12
+              14,
+              16
             ]
           ],
-          "winner": "side_a",
-          "draw": "8"
+          "winner": "side_b",
+          "draw": "10"
         },
         {
           "id": "64da8edc208f73b6",
@@ -7628,8 +7663,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              4,
+              15
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "3"
         },
         {
@@ -9165,6 +9209,23 @@
         {
           "pos": 1,
           "players": [
+            "Emil Bjarki Kaaber"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 4,
+          "won": 3,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "3-1",
+          "games": "7-2",
+          "points": "141-96",
+          "pts": 3
+        },
+        {
+          "pos": 2,
+          "players": [
             "Maxim Plugari"
           ],
           "teams": [
@@ -9177,23 +9238,6 @@
           "matches": "2-0",
           "games": "4-1",
           "points": "83-64",
-          "pts": 2
-        },
-        {
-          "pos": 2,
-          "players": [
-            "Emil Bjarki Kaaber"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 3,
-          "won": 2,
-          "drawn": 0,
-          "lost": 1,
-          "matches": "2-1",
-          "games": "5-2",
-          "points": "111-79",
           "pts": 2
         },
         {
@@ -9238,17 +9282,17 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 2,
+          "played": 3,
           "won": 0,
           "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "27-60",
+          "lost": 3,
+          "matches": "0-3",
+          "games": "0-6",
+          "points": "44-90",
           "pts": 0
         }
       ],
-      "finished": 6
+      "finished": 7
     },
     "2": {
       "name": "U13 KK Einliða - U13 KK Einliða F",
@@ -9594,22 +9638,39 @@
         {
           "pos": 1,
           "players": [
-            "Kristinn Ólafur Hreiðarsson"
+            "Benedikt White"
           ],
           "teams": [
-            "Afturelding"
+            "BH"
           ],
           "played": 2,
           "won": 2,
           "drawn": 0,
           "lost": 0,
           "matches": "2-0",
-          "games": "4-1",
-          "points": "73-52",
+          "games": "4-2",
+          "points": "87-67",
           "pts": 2
         },
         {
           "pos": 2,
+          "players": [
+            "Kristinn Ólafur Hreiðarsson"
+          ],
+          "teams": [
+            "Afturelding"
+          ],
+          "played": 3,
+          "won": 2,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "2-1",
+          "games": "5-3",
+          "points": "109-96",
+          "pts": 2
+        },
+        {
+          "pos": 3,
           "players": [
             "Einar Máni Guðnason"
           ],
@@ -9623,23 +9684,6 @@
           "matches": "1-0",
           "games": "2-0",
           "points": "30-20",
-          "pts": 1
-        },
-        {
-          "pos": 3,
-          "players": [
-            "Benedikt White"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 1,
-          "won": 1,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-1",
-          "points": "43-31",
           "pts": 1
         },
         {
@@ -9677,7 +9721,7 @@
           "pts": 0
         }
       ],
-      "finished": 4
+      "finished": 5
     },
     "8": {
       "name": "U15 KK Einliða - U15 KK Einliða E",
