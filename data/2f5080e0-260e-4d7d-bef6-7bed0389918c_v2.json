@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T12:35:21.955830+00:00",
-  "last_changed": "Saturday, December 12, 2026 12:32 PM GMT",
+  "last_updated": "2026-12-12T12:40:31.259714+00:00",
+  "last_changed": "Saturday, December 12, 2026 12:39 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -1516,8 +1516,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              7,
+              15
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "14"
         },
         {
@@ -1588,8 +1597,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              5
+            ],
+            [
+              15,
+              4
+            ]
+          ],
+          "winner": "side_a",
           "draw": "16"
         },
         {
@@ -1612,8 +1630,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              11,
+              15
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "10"
         },
         {
@@ -1636,8 +1663,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              10,
+              15
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "29"
         },
         {
@@ -4863,8 +4899,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              5,
+              15
+            ],
+            [
+              4,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "16"
         },
         {
@@ -4911,8 +4956,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              10
+            ],
+            [
+              15,
+              13
+            ]
+          ],
+          "winner": "side_a",
           "draw": "29"
         },
         {
@@ -7932,8 +7986,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              11
+            ],
+            [
+              15,
+              13
+            ]
+          ],
+          "winner": "side_a",
           "draw": "10"
         },
         {
@@ -9836,23 +9899,6 @@
         {
           "pos": 3,
           "players": [
-            "Kjartan Pétur Hannesson"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 3,
-          "won": 1,
-          "drawn": 0,
-          "lost": 2,
-          "matches": "1-2",
-          "games": "3-5",
-          "points": "92-106",
-          "pts": 1
-        },
-        {
-          "pos": 4,
-          "players": [
             "Einar Máni Guðnason"
           ],
           "teams": [
@@ -9868,24 +9914,41 @@
           "pts": 1
         },
         {
-          "pos": 5,
+          "pos": 4,
           "players": [
             "Gunnar Georg Kristjánsson"
           ],
           "teams": [
             "Afturelding"
           ],
-          "played": 2,
-          "won": 0,
+          "played": 3,
+          "won": 1,
           "drawn": 0,
           "lost": 2,
-          "matches": "0-2",
-          "games": "1-4",
-          "points": "54-73",
-          "pts": 0
+          "matches": "1-2",
+          "games": "3-4",
+          "points": "84-97",
+          "pts": 1
+        },
+        {
+          "pos": 5,
+          "players": [
+            "Kjartan Pétur Hannesson"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 4,
+          "won": 1,
+          "drawn": 0,
+          "lost": 3,
+          "matches": "1-3",
+          "games": "3-7",
+          "points": "116-136",
+          "pts": 1
         }
       ],
-      "finished": 6
+      "finished": 7
     },
     "8": {
       "name": "U15 KK Einliða - U15 KK Einliða E",
@@ -10135,6 +10198,23 @@
         {
           "pos": 1,
           "players": [
+            "Minh Cong Le"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-20",
+          "pts": 1
+        },
+        {
+          "pos": 2,
+          "players": [
             "Björn Helgi Þórarinsson"
           ],
           "teams": [
@@ -10150,41 +10230,7 @@
           "pts": 0
         },
         {
-          "pos": 1,
-          "players": [
-            "Christian Stefán Hover"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
-          "players": [
-            "Minh Cong Le"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Sölvi Leó Sigfússon"
           ],
@@ -10199,9 +10245,26 @@
           "games": "0-0",
           "points": "0-0",
           "pts": 0
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Christian Stefán Hover"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "20-30",
+          "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 1
     },
     "15": {
       "name": "U17 KK Einliða - U17 KK Einliða C",
@@ -10293,22 +10356,22 @@
         {
           "pos": 1,
           "players": [
-            "Aron Lindberg Jónasson"
+            "Huy Hoang Pham"
           ],
           "teams": [
-            "BH"
+            "TBR"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-9",
+          "pts": 1
         },
         {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Karl Oddur Jónasson"
           ],
@@ -10325,7 +10388,7 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Krzysztof Wójcik"
           ],
@@ -10342,24 +10405,24 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 4,
           "players": [
-            "Huy Hoang Pham"
+            "Aron Lindberg Jónasson"
           ],
           "teams": [
-            "TBR"
+            "BH"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "9-30",
           "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 1
     },
     "17": {
       "name": "U19 KK Einliða - U19 KK Einliða A",
@@ -11262,6 +11325,23 @@
         {
           "pos": 1,
           "players": [
+            "Margrét Birta Snorradóttir"
+          ],
+          "teams": [
+            "BH"
+          ],
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-23",
+          "pts": 1
+        },
+        {
+          "pos": 2,
+          "players": [
             "Hafdís Sara Bragadóttir"
           ],
           "teams": [
@@ -11277,24 +11357,7 @@
           "pts": 0
         },
         {
-          "pos": 1,
-          "players": [
-            "Margrét Birta Snorradóttir"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Erla Kristín Hallsdóttir"
           ],
@@ -11311,7 +11374,7 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Emilía Ebba Björnsdóttir"
           ],
@@ -11328,24 +11391,24 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 5,
           "players": [
             "Emilíanna Katrín Eysteinsdóttir"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "23-30",
           "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 1
     }
   }
 }
