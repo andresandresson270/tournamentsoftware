@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T11:50:26.908824+00:00",
-  "last_changed": "Saturday, December 12, 2026 11:49 AM GMT",
+  "last_updated": "2026-12-12T12:00:47.216820+00:00",
+  "last_changed": "Saturday, December 12, 2026 11:59 AM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -1116,8 +1116,21 @@
           ],
           "opponent_team": "Hamar",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              6
+            ],
+            [
+              8,
+              15
+            ],
+            [
+              15,
+              7
+            ]
+          ],
+          "winner": "side_a",
           "draw": "12"
         },
         {
@@ -4404,8 +4417,21 @@
           ],
           "opponent_team": "Hamar",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              13
+            ],
+            [
+              9,
+              15
+            ],
+            [
+              12,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "4"
         },
         {
@@ -4476,8 +4502,21 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              9,
+              15
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              11,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "12"
         },
         {
@@ -6468,54 +6507,6 @@
           "draw": "4"
         },
         {
-          "id": "fcc6ca3d71b37f7d",
-          "time": "Sat 12/12/2026 11:40 AM",
-          "round": "Round 3",
-          "event": "U13 KK Einliða - U13 KK Einliða D",
-          "type": "singles",
-          "our_players": [
-            "Jón Ingi Arason"
-          ],
-          "our_player_teams": [
-            "Hamar"
-          ],
-          "opponent_players": [
-            "Kristófer Hugi Einarsson"
-          ],
-          "opponent_player_teams": [
-            "BH"
-          ],
-          "opponent_team": "BH",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "4"
-        },
-        {
-          "id": "def8e0e648f714bd",
-          "time": "Sat 12/12/2026 11:40 AM",
-          "round": "Round 3",
-          "event": "U15 KK Einliða - U15 KK Einliða C",
-          "type": "singles",
-          "our_players": [
-            "Róbert Tinni Örvarsson"
-          ],
-          "our_player_teams": [
-            "Hamar"
-          ],
-          "opponent_players": [
-            "Oskar Yassin Nastasi"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "12"
-        },
-        {
           "id": "3fa01b8336601a45",
           "time": "Sat 12/12/2026 11:40 AM",
           "round": "Round 3",
@@ -6547,6 +6538,80 @@
           ],
           "winner": "side_a",
           "draw": "8"
+        },
+        {
+          "id": "fcc6ca3d71b37f7d",
+          "time": "Sat 12/12/2026 11:40 AM",
+          "round": "Round 3",
+          "event": "U13 KK Einliða - U13 KK Einliða D",
+          "type": "singles",
+          "our_players": [
+            "Jón Ingi Arason"
+          ],
+          "our_player_teams": [
+            "Hamar"
+          ],
+          "opponent_players": [
+            "Kristófer Hugi Einarsson"
+          ],
+          "opponent_player_teams": [
+            "BH"
+          ],
+          "opponent_team": "BH",
+          "result": "",
+          "result_games": [
+            [
+              13,
+              15
+            ],
+            [
+              15,
+              9
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "4"
+        },
+        {
+          "id": "def8e0e648f714bd",
+          "time": "Sat 12/12/2026 11:40 AM",
+          "round": "Round 3",
+          "event": "U15 KK Einliða - U15 KK Einliða C",
+          "type": "singles",
+          "our_players": [
+            "Róbert Tinni Örvarsson"
+          ],
+          "our_player_teams": [
+            "Hamar"
+          ],
+          "opponent_players": [
+            "Oskar Yassin Nastasi"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [
+            [
+              6,
+              15
+            ],
+            [
+              15,
+              8
+            ],
+            [
+              7,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "12"
         },
         {
           "id": "c0552fc956e234f5",
@@ -7376,6 +7441,39 @@
           "walkover": true
         },
         {
+          "id": "3fa01b8336601a45",
+          "time": "Sat 12/12/2026 11:40 AM",
+          "round": "Round 3",
+          "event": "U15 KK Einliða - U15 KK Einliða E",
+          "type": "singles",
+          "our_players": [
+            "Kristófer Davíð Georgsson"
+          ],
+          "our_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_players": [
+            "Óliver Nói Búason"
+          ],
+          "opponent_player_teams": [
+            "Hamar"
+          ],
+          "opponent_team": "Hamar",
+          "result": "",
+          "result_games": [
+            [
+              6,
+              15
+            ],
+            [
+              6,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "8"
+        },
+        {
           "id": "cdce55e738cce2c4",
           "time": "Sat 12/12/2026 11:40 AM",
           "round": "Round 3",
@@ -7448,39 +7546,6 @@
           "draw": "8"
         },
         {
-          "id": "3fa01b8336601a45",
-          "time": "Sat 12/12/2026 11:40 AM",
-          "round": "Round 3",
-          "event": "U15 KK Einliða - U15 KK Einliða E",
-          "type": "singles",
-          "our_players": [
-            "Kristófer Davíð Georgsson"
-          ],
-          "our_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_players": [
-            "Óliver Nói Búason"
-          ],
-          "opponent_player_teams": [
-            "Hamar"
-          ],
-          "opponent_team": "Hamar",
-          "result": "",
-          "result_games": [
-            [
-              6,
-              15
-            ],
-            [
-              6,
-              15
-            ]
-          ],
-          "winner": "side_b",
-          "draw": "8"
-        },
-        {
           "id": "c6cdf86603696678",
           "time": "Sat 12/12/2026 11:40 AM",
           "round": "Round 3",
@@ -7500,8 +7565,21 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              9
+            ],
+            [
+              13,
+              15
+            ],
+            [
+              15,
+              11
+            ]
+          ],
+          "winner": "side_a",
           "draw": "12"
         },
         {
@@ -9004,13 +9082,13 @@
           "teams": [
             "BH"
           ],
-          "played": 2,
+          "played": 3,
           "won": 1,
           "drawn": 0,
-          "lost": 1,
-          "matches": "1-1",
-          "games": "3-2",
-          "points": "60-62",
+          "lost": 2,
+          "matches": "1-2",
+          "games": "4-4",
+          "points": "96-105",
           "pts": 1
         },
         {
@@ -9038,17 +9116,17 @@
           "teams": [
             "Hamar"
           ],
-          "played": 2,
-          "won": 0,
+          "played": 3,
+          "won": 1,
           "drawn": 0,
           "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "45-60",
-          "pts": 0
+          "matches": "1-2",
+          "games": "2-5",
+          "points": "88-96",
+          "pts": 1
         }
       ],
-      "finished": 5
+      "finished": 6
     },
     "3": {
       "name": "U13 KK Einliða - U13 KK Einliða E",
@@ -9411,52 +9489,52 @@
         {
           "pos": 1,
           "players": [
+            "Oskar Yassin Nastasi"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 3,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "3-0",
+          "games": "6-2",
+          "points": "116-86",
+          "pts": 3
+        },
+        {
+          "pos": 2,
+          "players": [
             "Róbert Tinni Örvarsson"
           ],
           "teams": [
             "Hamar"
           ],
-          "played": 2,
+          "played": 3,
           "won": 2,
           "drawn": 0,
-          "lost": 0,
-          "matches": "2-0",
-          "games": "4-0",
-          "points": "60-35",
+          "lost": 1,
+          "matches": "2-1",
+          "games": "5-2",
+          "points": "88-73",
           "pts": 2
         },
         {
-          "pos": 2,
+          "pos": 3,
           "players": [
             "Guðbrandur Gísli Sigurbergsson"
           ],
           "teams": [
             "Afturelding"
           ],
-          "played": 2,
+          "played": 3,
           "won": 1,
           "drawn": 0,
-          "lost": 1,
-          "matches": "1-1",
-          "games": "2-3",
-          "points": "67-76",
-          "pts": 1
-        },
-        {
-          "pos": 3,
-          "players": [
-            "Oskar Yassin Nastasi"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 2,
-          "won": 1,
-          "drawn": 0,
-          "lost": 1,
-          "matches": "1-1",
-          "games": "3-2",
-          "points": "76-60",
+          "lost": 2,
+          "matches": "1-2",
+          "games": "3-5",
+          "points": "108-113",
           "pts": 1
         },
         {
@@ -9467,17 +9545,17 @@
           "teams": [
             "BH"
           ],
-          "played": 2,
+          "played": 3,
           "won": 0,
           "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "28-60",
+          "lost": 3,
+          "matches": "0-3",
+          "games": "1-6",
+          "points": "63-103",
           "pts": 0
         }
       ],
-      "finished": 4
+      "finished": 6
     },
     "10": {
       "name": "U15 KK Einliða - U15 KK Einliða D",
