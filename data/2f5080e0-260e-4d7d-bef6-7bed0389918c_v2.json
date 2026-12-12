@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T14:25:22.983056+00:00",
-  "last_changed": "Saturday, December 12, 2026 2:24 PM GMT",
+  "last_updated": "2026-12-12T14:30:41.309706+00:00",
+  "last_changed": "Saturday, December 12, 2026 2:28 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -2764,30 +2764,6 @@
           "draw": "27"
         },
         {
-          "id": "2400289f5e1a2086",
-          "time": "Sat 12/12/2026 2:00 PM",
-          "round": "Round 2",
-          "event": "U15 KK Einliða - U15 KK Einliða B",
-          "type": "singles",
-          "our_players": [
-            "Phong Hai Ngyen"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Kári Bjarni Kristjánsson"
-          ],
-          "opponent_player_teams": [
-            "BH"
-          ],
-          "opponent_team": "BH",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "11"
-        },
-        {
           "id": "52c94fa8c7eb24ec",
           "time": "Sat 12/12/2026 2:00 PM",
           "round": "Round 3",
@@ -2819,6 +2795,30 @@
           ],
           "winner": "side_b",
           "draw": "29"
+        },
+        {
+          "id": "2400289f5e1a2086",
+          "time": "Sat 12/12/2026 2:00 PM",
+          "round": "Round 2",
+          "event": "U15 KK Einliða - U15 KK Einliða B",
+          "type": "singles",
+          "our_players": [
+            "Phong Hai Ngyen"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Kári Bjarni Kristjánsson"
+          ],
+          "opponent_player_teams": [
+            "BH"
+          ],
+          "opponent_team": "BH",
+          "result": "",
+          "result_games": [],
+          "winner": null,
+          "draw": "11"
         },
         {
           "id": "80d9939e1e3461e0",
@@ -5747,30 +5747,6 @@
           "draw": "16"
         },
         {
-          "id": "2400289f5e1a2086",
-          "time": "Sat 12/12/2026 2:00 PM",
-          "round": "Round 2",
-          "event": "U15 KK Einliða - U15 KK Einliða B",
-          "type": "singles",
-          "our_players": [
-            "Kári Bjarni Kristjánsson"
-          ],
-          "our_player_teams": [
-            "BH"
-          ],
-          "opponent_players": [
-            "Phong Hai Ngyen"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "11"
-        },
-        {
           "id": "4ef73f34ccbd64bf",
           "time": "Sat 12/12/2026 2:00 PM",
           "round": "Round 3",
@@ -5874,6 +5850,30 @@
           "draw": "29"
         },
         {
+          "id": "2400289f5e1a2086",
+          "time": "Sat 12/12/2026 2:00 PM",
+          "round": "Round 2",
+          "event": "U15 KK Einliða - U15 KK Einliða B",
+          "type": "singles",
+          "our_players": [
+            "Kári Bjarni Kristjánsson"
+          ],
+          "our_player_teams": [
+            "BH"
+          ],
+          "opponent_players": [
+            "Phong Hai Ngyen"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [],
+          "winner": null,
+          "draw": "11"
+        },
+        {
           "id": "c929d61423484500",
           "time": "Sat 12/12/2026 2:00 PM",
           "round": "Round 2",
@@ -5893,8 +5893,21 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              20,
+              21
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              15,
+              9
+            ]
+          ],
+          "winner": "side_a",
           "draw": "28"
         },
         {
@@ -9008,8 +9021,21 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              21,
+              20
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              9,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "28"
         },
         {
@@ -11928,14 +11954,14 @@
           "teams": [
             "BH"
           ],
-          "played": 2,
-          "won": 2,
+          "played": 3,
+          "won": 3,
           "drawn": 0,
           "lost": 0,
-          "matches": "2-0",
-          "games": "4-0",
-          "points": "63-44",
-          "pts": 2
+          "matches": "3-0",
+          "games": "6-1",
+          "points": "113-85",
+          "pts": 3
         },
         {
           "pos": 2,
@@ -11945,13 +11971,13 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 1,
+          "played": 2,
           "won": 1,
           "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-1",
-          "points": "44-40",
+          "lost": 1,
+          "matches": "1-1",
+          "games": "3-3",
+          "points": "85-90",
           "pts": 1
         },
         {
@@ -11989,7 +12015,7 @@
           "pts": 0
         }
       ],
-      "finished": 3
+      "finished": 4
     },
     "29": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða E",
