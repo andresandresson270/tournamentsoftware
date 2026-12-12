@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T10:35:23.348279+00:00",
-  "last_changed": "Saturday, December 12, 2026 10:35 AM GMT",
+  "last_updated": "2026-12-12T10:40:30.018922+00:00",
+  "last_changed": "Saturday, December 12, 2026 10:40 AM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -304,30 +304,6 @@
           "draw": "2"
         },
         {
-          "id": "6118e6dca14730d6",
-          "time": "Sat 12/12/2026 10:20 AM",
-          "round": "Round 2",
-          "event": "U13 KK Einliða - U13 KK Einliða E",
-          "type": "singles",
-          "our_players": [
-            "Emil Bjarki Kaaber"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Brynjólfur Árnason"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "3"
-        },
-        {
           "id": "c661cc3cdefe4bf1",
           "time": "Sat 12/12/2026 10:20 AM",
           "round": "Round 2",
@@ -361,6 +337,30 @@
           "draw": "2"
         },
         {
+          "id": "6118e6dca14730d6",
+          "time": "Sat 12/12/2026 10:20 AM",
+          "round": "Round 2",
+          "event": "U13 KK Einliða - U13 KK Einliða E",
+          "type": "singles",
+          "our_players": [
+            "Emil Bjarki Kaaber"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Brynjólfur Árnason"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [],
+          "winner": null,
+          "draw": "3"
+        },
+        {
           "id": "fb891956167f99c9",
           "time": "Sat 12/12/2026 10:20 AM",
           "round": "Round 2",
@@ -380,8 +380,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              9
+            ],
+            [
+              15,
+              13
+            ]
+          ],
+          "winner": "side_a",
           "draw": "1"
         },
         {
@@ -452,8 +461,21 @@
           ],
           "opponent_team": "Hamar",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              10,
+              15
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              6,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "5"
         },
         {
@@ -3582,8 +3604,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              9,
+              15
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "1"
         },
         {
@@ -5688,8 +5719,21 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              10
+            ],
+            [
+              13,
+              15
+            ],
+            [
+              15,
+              6
+            ]
+          ],
+          "winner": "side_a",
           "draw": "5"
         },
         {
@@ -6485,8 +6529,17 @@
           ],
           "opponent_team": "ÍA",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              11,
+              15
+            ],
+            [
+              12,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "5"
         },
         {
@@ -7943,8 +7996,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              11
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "winner": "side_a",
           "draw": "5"
         },
         {
@@ -8024,30 +8086,30 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-13",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-0",
+          "points": "60-35",
+          "pts": 2
         },
         {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Ýmir Örn Rolfsson"
           ],
           "teams": [
             "BH"
           ],
-          "played": 1,
+          "played": 2,
           "won": 1,
           "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-13",
+          "lost": 1,
+          "matches": "1-1",
+          "games": "2-2",
+          "points": "52-43",
           "pts": 1
         },
         {
@@ -8085,7 +8147,7 @@
           "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 3
     },
     "6": {
       "name": "U13 KK Einliða - U13 KK Einliða B",
@@ -8177,36 +8239,36 @@
         {
           "pos": 1,
           "players": [
-            "Emil Úlfur Búason"
-          ],
-          "teams": [
-            "Hamar"
-          ],
-          "played": 1,
-          "won": 1,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-17",
-          "pts": 1
-        },
-        {
-          "pos": 2,
-          "players": [
             "Guðmundur Ágúst Ólafsson"
           ],
           "teams": [
             "ÍA"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "35-27",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-0",
+          "points": "65-50",
+          "pts": 2
+        },
+        {
+          "pos": 2,
+          "players": [
+            "Emil Úlfur Búason"
+          ],
+          "teams": [
+            "Hamar"
+          ],
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "2-0",
+          "games": "4-1",
+          "points": "73-48",
+          "pts": 2
         },
         {
           "pos": 3,
@@ -8216,13 +8278,13 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "27-35",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "1-4",
+          "points": "58-78",
           "pts": 0
         },
         {
@@ -8233,17 +8295,17 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "17-30",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "0-4",
+          "points": "40-60",
           "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 4
     },
     "4": {
       "name": "U13 KK Einliða - U13 KK Einliða D",
