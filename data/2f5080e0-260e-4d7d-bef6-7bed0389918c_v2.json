@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T14:10:31.465931+00:00",
-  "last_changed": "Saturday, December 12, 2026 2:08 PM GMT",
+  "last_updated": "2026-12-12T14:15:29.435273+00:00",
+  "last_changed": "Saturday, December 12, 2026 2:12 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -2717,8 +2717,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              11
+            ]
+          ],
+          "winner": "side_a",
           "draw": "7"
         },
         {
@@ -2765,8 +2774,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              8
+            ]
+          ],
+          "winner": "side_a",
           "draw": "27"
         },
         {
@@ -10260,34 +10278,17 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-26",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-0",
+          "points": "60-43",
+          "pts": 2
         },
         {
           "pos": 3,
-          "players": [
-            "Baldur Gísli Sigurjónsson"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 1,
-          "won": 0,
-          "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "15-30",
-          "pts": 0
-        },
-        {
-          "pos": 4,
           "players": [
             "Khanh Gia Le"
           ],
@@ -10302,9 +10303,26 @@
           "games": "0-4",
           "points": "41-60",
           "pts": 0
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Baldur Gísli Sigurjónsson"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "matches": "0-2",
+          "games": "0-4",
+          "points": "32-60",
+          "pts": 0
         }
       ],
-      "finished": 3
+      "finished": 4
     },
     "11": {
       "name": "U15 KK Einliða - U15 KK Einliða B",
@@ -11765,14 +11783,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "32-26",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-0",
+          "points": "62-38",
+          "pts": 2
         },
         {
           "pos": 2,
@@ -11794,23 +11812,6 @@
         {
           "pos": 3,
           "players": [
-            "Hanna Lilja M. Atladóttir"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 2,
-          "won": 1,
-          "drawn": 0,
-          "lost": 1,
-          "matches": "1-1",
-          "games": "3-3",
-          "points": "81-69",
-          "pts": 1
-        },
-        {
-          "pos": 4,
-          "players": [
             "Guðný Lára Gunnarsdóttir"
           ],
           "teams": [
@@ -11823,6 +11824,23 @@
           "matches": "1-1",
           "games": "2-2",
           "points": "57-55",
+          "pts": 1
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Hanna Lilja M. Atladóttir"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 3,
+          "won": 1,
+          "drawn": 0,
+          "lost": 2,
+          "matches": "1-2",
+          "games": "3-5",
+          "points": "93-99",
           "pts": 1
         },
         {
@@ -11843,7 +11861,7 @@
           "pts": 0
         }
       ],
-      "finished": 4
+      "finished": 5
     },
     "28": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða D",
