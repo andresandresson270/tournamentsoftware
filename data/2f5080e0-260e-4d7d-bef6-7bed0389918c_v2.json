@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T12:10:31.913262+00:00",
-  "last_changed": "Saturday, December 12, 2026 12:09 PM GMT",
+  "last_updated": "2026-12-12T12:15:29.984864+00:00",
+  "last_changed": "Saturday, December 12, 2026 12:12 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -1153,8 +1153,21 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              7
+            ],
+            [
+              13,
+              15
+            ],
+            [
+              15,
+              11
+            ]
+          ],
+          "winner": "side_a",
           "draw": "10"
         },
         {
@@ -1181,6 +1194,39 @@
           "winner": "side_b",
           "draw": "13",
           "walkover": true
+        },
+        {
+          "id": "64da8edc208f73b6",
+          "time": "Sat 12/12/2026 12:00 PM",
+          "round": "Round 4",
+          "event": "U13 KK Einliða - U13 KK Einliða E",
+          "type": "singles",
+          "our_players": [
+            "Emil Bjarki Kaaber"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Kári Kristinn Helgason"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              13
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "3"
         },
         {
           "id": "5c8c235517e1270d",
@@ -1255,39 +1301,6 @@
           "draw": "23"
         },
         {
-          "id": "64da8edc208f73b6",
-          "time": "Sat 12/12/2026 12:00 PM",
-          "round": "Round 4",
-          "event": "U13 KK Einliða - U13 KK Einliða E",
-          "type": "singles",
-          "our_players": [
-            "Emil Bjarki Kaaber"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Kári Kristinn Helgason"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [
-            [
-              15,
-              4
-            ],
-            [
-              15,
-              13
-            ]
-          ],
-          "winner": "side_a",
-          "draw": "3"
-        },
-        {
           "id": "177ddfac52688af1",
           "time": "Sat 12/12/2026 12:00 PM",
           "round": "Round 4",
@@ -1331,8 +1344,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              8,
+              15
+            ],
+            [
+              7,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "2"
         },
         {
@@ -7583,30 +7605,6 @@
           "draw": "8"
         },
         {
-          "id": "cdce55e738cce2c4",
-          "time": "Sat 12/12/2026 11:40 AM",
-          "round": "Round 3",
-          "event": "U15 KK Einliða - U15 KK Einliða D",
-          "type": "singles",
-          "our_players": [
-            "Einar Máni Guðnason"
-          ],
-          "our_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_players": [
-            "Kjartan Pétur Hannesson"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "10"
-        },
-        {
           "id": "27aba0edc6d63856",
           "time": "Sat 12/12/2026 11:40 AM",
           "round": "Round 3",
@@ -7638,6 +7636,43 @@
             [
               14,
               16
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "10"
+        },
+        {
+          "id": "cdce55e738cce2c4",
+          "time": "Sat 12/12/2026 11:40 AM",
+          "round": "Round 3",
+          "event": "U15 KK Einliða - U15 KK Einliða D",
+          "type": "singles",
+          "our_players": [
+            "Einar Máni Guðnason"
+          ],
+          "our_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_players": [
+            "Kjartan Pétur Hannesson"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [
+            [
+              7,
+              15
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              11,
+              15
             ]
           ],
           "winner": "side_b",
@@ -7696,8 +7731,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              8
+            ],
+            [
+              15,
+              7
+            ]
+          ],
+          "winner": "side_a",
           "draw": "2"
         },
         {
@@ -9327,14 +9371,14 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 3,
-          "won": 2,
+          "played": 4,
+          "won": 3,
           "drawn": 0,
           "lost": 1,
-          "matches": "2-1",
-          "games": "4-2",
-          "points": "73-71",
-          "pts": 2
+          "matches": "3-1",
+          "games": "6-2",
+          "points": "103-86",
+          "pts": 3
         },
         {
           "pos": 3,
@@ -9344,13 +9388,13 @@
           "teams": [
             "TBR"
           ],
-          "played": 2,
+          "played": 3,
           "won": 1,
           "drawn": 0,
-          "lost": 1,
-          "matches": "1-1",
-          "games": "2-2",
-          "points": "49-45",
+          "lost": 2,
+          "matches": "1-2",
+          "games": "2-4",
+          "points": "64-75",
           "pts": 1
         },
         {
@@ -9388,7 +9432,7 @@
           "pts": 0
         }
       ],
-      "finished": 6
+      "finished": 7
     },
     "7": {
       "name": "U15 KK Einliða - U15 KK Einliða A",
@@ -9672,22 +9716,39 @@
         {
           "pos": 3,
           "players": [
+            "Kjartan Pétur Hannesson"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 3,
+          "won": 1,
+          "drawn": 0,
+          "lost": 2,
+          "matches": "1-2",
+          "games": "3-5",
+          "points": "92-106",
+          "pts": 1
+        },
+        {
+          "pos": 4,
+          "players": [
             "Einar Máni Guðnason"
           ],
           "teams": [
             "Afturelding"
           ],
-          "played": 1,
+          "played": 2,
           "won": 1,
           "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-20",
+          "lost": 1,
+          "matches": "1-1",
+          "games": "3-2",
+          "points": "63-63",
           "pts": 1
         },
         {
-          "pos": 4,
+          "pos": 5,
           "players": [
             "Gunnar Georg Kristjánsson"
           ],
@@ -9702,26 +9763,9 @@
           "games": "1-4",
           "points": "54-73",
           "pts": 0
-        },
-        {
-          "pos": 5,
-          "players": [
-            "Kjartan Pétur Hannesson"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 2,
-          "won": 0,
-          "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "1-4",
-          "points": "49-73",
-          "pts": 0
         }
       ],
-      "finished": 5
+      "finished": 6
     },
     "8": {
       "name": "U15 KK Einliða - U15 KK Einliða E",
