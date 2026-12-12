@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T13:05:25.129724+00:00",
-  "last_changed": "Saturday, December 12, 2026 1:04 PM GMT",
+  "last_updated": "2026-12-12T13:10:27.096018+00:00",
+  "last_changed": "Saturday, December 12, 2026 1:08 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -1864,30 +1864,6 @@
           "draw": "27"
         },
         {
-          "id": "f53ced26b5a24051",
-          "time": "Sat 12/12/2026 12:40 PM",
-          "round": "Round 5",
-          "event": "U13 KK Einliða - U13 KK Einliða E",
-          "type": "singles",
-          "our_players": [
-            "Ragnar Enno Kyas"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Kári Kristinn Helgason"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "3"
-        },
-        {
           "id": "eac634579048fcec",
           "time": "Sat 12/12/2026 12:40 PM",
           "round": "Round 1",
@@ -1923,6 +1899,39 @@
           ],
           "winner": "side_b",
           "draw": "27"
+        },
+        {
+          "id": "f53ced26b5a24051",
+          "time": "Sat 12/12/2026 12:40 PM",
+          "round": "Round 5",
+          "event": "U13 KK Einliða - U13 KK Einliða E",
+          "type": "singles",
+          "our_players": [
+            "Ragnar Enno Kyas"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Kári Kristinn Helgason"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [
+            [
+              8,
+              15
+            ],
+            [
+              5,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "3"
         },
         {
           "id": "d29320e6d0176bd4",
@@ -8282,8 +8291,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              8
+            ],
+            [
+              15,
+              5
+            ]
+          ],
+          "winner": "side_a",
           "draw": "3"
         },
         {
@@ -9703,39 +9721,39 @@
         {
           "pos": 4,
           "players": [
-            "Ragnar Enno Kyas"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 3,
-          "won": 0,
-          "drawn": 0,
-          "lost": 3,
-          "matches": "0-3",
-          "games": "0-6",
-          "points": "48-90",
-          "pts": 0
-        },
-        {
-          "pos": 5,
-          "players": [
             "Kári Kristinn Helgason"
           ],
           "teams": [
             "Afturelding"
           ],
-          "played": 3,
-          "won": 0,
+          "played": 4,
+          "won": 1,
           "drawn": 0,
           "lost": 3,
-          "matches": "0-3",
-          "games": "0-6",
-          "points": "44-90",
+          "matches": "1-3",
+          "games": "2-6",
+          "points": "74-103",
+          "pts": 1
+        },
+        {
+          "pos": 5,
+          "players": [
+            "Ragnar Enno Kyas"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 4,
+          "won": 0,
+          "drawn": 0,
+          "lost": 4,
+          "matches": "0-4",
+          "games": "0-8",
+          "points": "61-120",
           "pts": 0
         }
       ],
-      "finished": 9
+      "finished": 10
     },
     "2": {
       "name": "U13 KK Einliða - U13 KK Einliða F",
