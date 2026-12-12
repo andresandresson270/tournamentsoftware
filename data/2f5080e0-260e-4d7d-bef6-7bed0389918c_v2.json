@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T14:05:27.076959+00:00",
-  "last_changed": "Saturday, December 12, 2026 2:04 PM GMT",
+  "last_updated": "2026-12-12T14:10:31.465931+00:00",
+  "last_changed": "Saturday, December 12, 2026 2:08 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -2442,30 +2442,6 @@
           "draw": "17"
         },
         {
-          "id": "7e2234125e22e842",
-          "time": "Sat 12/12/2026 1:40 PM",
-          "round": "Round 2",
-          "event": "U17 KK Einliða - U17 KK Einliða C",
-          "type": "singles",
-          "our_players": [
-            "Mitar Pusic"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Egill Orri Ström Ólafsson"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "15"
-        },
-        {
           "id": "c05b5c1e7a5c4dbd",
           "time": "Sat 12/12/2026 1:40 PM",
           "round": "Round 2",
@@ -2497,54 +2473,6 @@
           ],
           "winner": "side_b",
           "draw": "16"
-        },
-        {
-          "id": "a2e8f6bd281285c2",
-          "time": "Sat 12/12/2026 1:40 PM",
-          "round": "Round 2",
-          "event": "U15 KK Einliða - U15 KK Einliða A",
-          "type": "singles",
-          "our_players": [
-            "Felix Krummi Lárusson"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Khanh Gia Le"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "7"
-        },
-        {
-          "id": "e95afd50f17b4b85",
-          "time": "Sat 12/12/2026 1:40 PM",
-          "round": "Round 1",
-          "event": "U19 KK Einliða - U19 KK Einliða A",
-          "type": "singles",
-          "our_players": [
-            "Ástþór Gauti Þorvaldsson"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Tuan Tat"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "17"
         },
         {
           "id": "b0e6d7d9f9008348",
@@ -2580,6 +2508,113 @@
           "draw": "26"
         },
         {
+          "id": "7e2234125e22e842",
+          "time": "Sat 12/12/2026 1:40 PM",
+          "round": "Round 2",
+          "event": "U17 KK Einliða - U17 KK Einliða C",
+          "type": "singles",
+          "our_players": [
+            "Mitar Pusic"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Egill Orri Ström Ólafsson"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              17
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              6,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "15"
+        },
+        {
+          "id": "a2e8f6bd281285c2",
+          "time": "Sat 12/12/2026 1:40 PM",
+          "round": "Round 2",
+          "event": "U15 KK Einliða - U15 KK Einliða A",
+          "type": "singles",
+          "our_players": [
+            "Felix Krummi Lárusson"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Khanh Gia Le"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              7
+            ],
+            [
+              15,
+              8
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "7"
+        },
+        {
+          "id": "e95afd50f17b4b85",
+          "time": "Sat 12/12/2026 1:40 PM",
+          "round": "Round 1",
+          "event": "U19 KK Einliða - U19 KK Einliða A",
+          "type": "singles",
+          "our_players": [
+            "Ástþór Gauti Þorvaldsson"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Tuan Tat"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [
+            [
+              14,
+              16
+            ],
+            [
+              15,
+              5
+            ],
+            [
+              17,
+              15
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "17"
+        },
+        {
           "id": "4f33e385355c8471",
           "time": "Sat 12/12/2026 1:40 PM",
           "round": "Round 3",
@@ -2599,8 +2634,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              9,
+              15
+            ],
+            [
+              14,
+              16
+            ]
+          ],
+          "winner": "side_b",
           "draw": "25"
         },
         {
@@ -8836,8 +8880,21 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              17,
+              15
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              15,
+              6
+            ]
+          ],
+          "winner": "side_a",
           "draw": "15"
         },
         {
@@ -10186,14 +10243,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-15",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-0",
+          "points": "60-30",
+          "pts": 2
         },
         {
           "pos": 2,
@@ -10215,23 +10272,6 @@
         {
           "pos": 3,
           "players": [
-            "Khanh Gia Le"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 1,
-          "won": 0,
-          "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "26-30",
-          "pts": 0
-        },
-        {
-          "pos": 4,
-          "players": [
             "Baldur Gísli Sigurjónsson"
           ],
           "teams": [
@@ -10245,9 +10285,26 @@
           "games": "0-2",
           "points": "15-30",
           "pts": 0
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Khanh Gia Le"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "matches": "0-2",
+          "games": "0-4",
+          "points": "41-60",
+          "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 3
     },
     "11": {
       "name": "U15 KK Einliða - U15 KK Einliða B",
@@ -10847,27 +10904,27 @@
         {
           "pos": 2,
           "players": [
-            "Mitar Pusic"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 3,
-          "players": [
             "Egill Orri Ström Ólafsson"
           ],
           "teams": [
             "Afturelding"
+          ],
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "1-1",
+          "games": "3-3",
+          "points": "82-80",
+          "pts": 1
+        },
+        {
+          "pos": 3,
+          "players": [
+            "Mitar Pusic"
+          ],
+          "teams": [
+            "TBR"
           ],
           "played": 1,
           "won": 0,
@@ -10875,7 +10932,7 @@
           "lost": 1,
           "matches": "0-1",
           "games": "1-2",
-          "points": "39-44",
+          "points": "36-43",
           "pts": 0
         },
         {
@@ -10896,7 +10953,7 @@
           "pts": 0
         }
       ],
-      "finished": 4
+      "finished": 5
     },
     "16": {
       "name": "U17 KK Einliða - U17 KK Einliða D",
@@ -11010,30 +11067,30 @@
           "teams": [
             "TBR"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "matches": "1-0",
+          "games": "2-1",
+          "points": "46-36",
+          "pts": 1
         },
         {
-          "pos": 2,
+          "pos": 3,
           "players": [
             "Tuan Tat"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "1-2",
+          "points": "36-46",
           "pts": 0
         },
         {
@@ -11054,7 +11111,7 @@
           "pts": 0
         }
       ],
-      "finished": 1
+      "finished": 2
     },
     "23": {
       "name": "U13 KVK Einliða - U13 KVK Einliða PLAYOFF",
@@ -11567,14 +11624,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-26",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-0",
+          "points": "61-49",
+          "pts": 2
         },
         {
           "pos": 2,
@@ -11584,13 +11641,13 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
+          "played": 2,
           "won": 1,
           "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-1",
-          "points": "43-29",
+          "lost": 1,
+          "matches": "1-1",
+          "games": "2-3",
+          "points": "66-60",
           "pts": 1
         },
         {
@@ -11611,7 +11668,7 @@
           "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 3
     },
     "26": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða B",
