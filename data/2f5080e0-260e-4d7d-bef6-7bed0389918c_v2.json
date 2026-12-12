@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T12:55:27.286543+00:00",
-  "last_changed": "Saturday, December 12, 2026 12:55 PM GMT",
+  "last_updated": "2026-12-12T13:00:51.780643+00:00",
+  "last_changed": "Saturday, December 12, 2026 1:00 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -1765,30 +1765,6 @@
           "draw": "3"
         },
         {
-          "id": "f53ced26b5a24051",
-          "time": "Sat 12/12/2026 12:40 PM",
-          "round": "Round 5",
-          "event": "U13 KK Einliða - U13 KK Einliða E",
-          "type": "singles",
-          "our_players": [
-            "Ragnar Enno Kyas"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Kári Kristinn Helgason"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "3"
-        },
-        {
           "id": "41b0164f87e3ea4a",
           "time": "Sat 12/12/2026 12:40 PM",
           "round": "Round 5",
@@ -1822,6 +1798,30 @@
           "draw": "2"
         },
         {
+          "id": "f53ced26b5a24051",
+          "time": "Sat 12/12/2026 12:40 PM",
+          "round": "Round 5",
+          "event": "U13 KK Einliða - U13 KK Einliða E",
+          "type": "singles",
+          "our_players": [
+            "Ragnar Enno Kyas"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Kári Kristinn Helgason"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [],
+          "winner": null,
+          "draw": "3"
+        },
+        {
           "id": "81f099a301165e31",
           "time": "Sat 12/12/2026 12:40 PM",
           "round": "Round 5",
@@ -1841,8 +1841,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              12
+            ],
+            [
+              15,
+              10
+            ]
+          ],
+          "winner": "side_a",
           "draw": "2"
         },
         {
@@ -1889,8 +1898,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              16,
+              14
+            ],
+            [
+              15,
+              9
+            ]
+          ],
+          "winner": "side_a",
           "draw": "27"
         },
         {
@@ -8203,8 +8221,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              14,
+              16
+            ],
+            [
+              9,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "27"
         },
         {
@@ -9708,14 +9735,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 3,
-          "won": 1,
+          "played": 4,
+          "won": 2,
           "drawn": 0,
           "lost": 2,
-          "matches": "1-2",
-          "games": "2-4",
-          "points": "64-75",
-          "pts": 1
+          "matches": "2-2",
+          "games": "4-4",
+          "points": "94-97",
+          "pts": 2
         },
         {
           "pos": 4,
@@ -9742,17 +9769,17 @@
           "teams": [
             "TBR"
           ],
-          "played": 3,
+          "played": 4,
           "won": 0,
           "drawn": 0,
-          "lost": 3,
-          "matches": "0-3",
-          "games": "1-6",
-          "points": "82-106",
+          "lost": 4,
+          "matches": "0-4",
+          "games": "1-8",
+          "points": "104-136",
           "pts": 0
         }
       ],
-      "finished": 9
+      "finished": 10
     },
     "7": {
       "name": "U15 KK Einliða - U15 KK Einliða A",
@@ -11287,6 +11314,23 @@
         {
           "pos": 1,
           "players": [
+            "Guðný Lára Gunnarsdóttir"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "31-23",
+          "pts": 1
+        },
+        {
+          "pos": 2,
+          "players": [
             "Susanna Nguyen"
           ],
           "teams": [
@@ -11302,24 +11346,7 @@
           "pts": 0
         },
         {
-          "pos": 1,
-          "players": [
-            "Guðný Lára Gunnarsdóttir"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Hanna Lilja M. Atladóttir"
           ],
@@ -11336,7 +11363,7 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Sandra María Hjaltadóttir"
           ],
@@ -11353,24 +11380,24 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 5,
           "players": [
             "Katla Bryndís Emilsdóttir"
           ],
           "teams": [
             "Afturelding"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "23-31",
           "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 1
     },
     "28": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða D",
