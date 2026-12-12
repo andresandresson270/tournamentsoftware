@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T09:45:34.252651+00:00",
-  "last_changed": "Saturday, December 12, 2026 9:43 AM GMT",
+  "last_updated": "2026-12-12T09:50:37.182157+00:00",
+  "last_changed": "Saturday, December 12, 2026 9:48 AM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -2971,30 +2971,6 @@
           "draw": "3"
         },
         {
-          "id": "4d22cf0ceb6353c9",
-          "time": "Sat 12/12/2026 9:20 AM",
-          "round": "Round 1",
-          "event": "U13 KK Einliða - U13 KK Einliða F",
-          "type": "singles",
-          "our_players": [
-            "Adam Símonarson"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Sölvi Páll Kvam"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "2"
-        },
-        {
           "id": "037cca93bd52704c",
           "time": "Sat 12/12/2026 9:20 AM",
           "round": "Round 1",
@@ -3061,6 +3037,39 @@
           "draw": "6"
         },
         {
+          "id": "4d22cf0ceb6353c9",
+          "time": "Sat 12/12/2026 9:20 AM",
+          "round": "Round 1",
+          "event": "U13 KK Einliða - U13 KK Einliða F",
+          "type": "singles",
+          "our_players": [
+            "Adam Símonarson"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Sölvi Páll Kvam"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [
+            [
+              13,
+              15
+            ],
+            [
+              11,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "2"
+        },
+        {
           "id": "0219a5da19167881",
           "time": "Sat 12/12/2026 9:20 AM",
           "round": "Round 1",
@@ -3080,8 +3089,17 @@
           ],
           "opponent_team": "ÍA",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              9,
+              15
+            ],
+            [
+              18,
+              20
+            ]
+          ],
+          "winner": "side_b",
           "draw": "5"
         },
         {
@@ -5099,30 +5117,6 @@
           "draw": "1"
         },
         {
-          "id": "0ad7c6235122587b",
-          "time": "Sat 12/12/2026 9:20 AM",
-          "round": "Round 1",
-          "event": "U13 KK Einliða - U13 KK Einliða B",
-          "type": "singles",
-          "our_players": [
-            "Bjartur Ágústsson"
-          ],
-          "our_player_teams": [
-            "BH"
-          ],
-          "opponent_players": [
-            "Henrik Veigar Ragnarsson"
-          ],
-          "opponent_player_teams": [
-            "BH"
-          ],
-          "opponent_team": "BH",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "6"
-        },
-        {
           "id": "240aa4b121aadc7a",
           "time": "Sat 12/12/2026 9:20 AM",
           "round": "Round 1",
@@ -5153,6 +5147,30 @@
             ]
           ],
           "winner": "side_b",
+          "draw": "6"
+        },
+        {
+          "id": "0ad7c6235122587b",
+          "time": "Sat 12/12/2026 9:20 AM",
+          "round": "Round 1",
+          "event": "U13 KK Einliða - U13 KK Einliða B",
+          "type": "singles",
+          "our_players": [
+            "Bjartur Ágústsson"
+          ],
+          "our_player_teams": [
+            "BH"
+          ],
+          "opponent_players": [
+            "Henrik Veigar Ragnarsson"
+          ],
+          "opponent_player_teams": [
+            "BH"
+          ],
+          "opponent_team": "BH",
+          "result": "",
+          "result_games": [],
+          "winner": null,
           "draw": "6"
         },
         {
@@ -7119,30 +7137,6 @@
           "draw": "3"
         },
         {
-          "id": "4d22cf0ceb6353c9",
-          "time": "Sat 12/12/2026 9:20 AM",
-          "round": "Round 1",
-          "event": "U13 KK Einliða - U13 KK Einliða F",
-          "type": "singles",
-          "our_players": [
-            "Sölvi Páll Kvam"
-          ],
-          "our_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_players": [
-            "Adam Símonarson"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "2"
-        },
-        {
           "id": "1d456bcefb15375f",
           "time": "Sat 12/12/2026 9:20 AM",
           "round": "Round 1",
@@ -7174,6 +7168,39 @@
           ],
           "winner": "side_b",
           "draw": "5"
+        },
+        {
+          "id": "4d22cf0ceb6353c9",
+          "time": "Sat 12/12/2026 9:20 AM",
+          "round": "Round 1",
+          "event": "U13 KK Einliða - U13 KK Einliða F",
+          "type": "singles",
+          "our_players": [
+            "Sölvi Páll Kvam"
+          ],
+          "our_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_players": [
+            "Adam Símonarson"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              13
+            ],
+            [
+              15,
+              11
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "2"
         },
         {
           "id": "a8e0c3bc6e401ea2",
@@ -7549,8 +7576,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              9
+            ],
+            [
+              20,
+              18
+            ]
+          ],
+          "winner": "side_a",
           "draw": "5"
         }
       ]
@@ -7743,35 +7779,35 @@
         {
           "pos": 2,
           "players": [
-            "Nóel Úlfar Dickie Jameson"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 2,
-          "players": [
             "Guðmundur Ágúst Ólafsson"
           ],
           "teams": [
             "ÍA"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "35-27",
+          "pts": 1
+        },
+        {
+          "pos": 3,
+          "players": [
+            "Nóel Úlfar Dickie Jameson"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "27-35",
           "pts": 0
         },
         {
@@ -7792,7 +7828,7 @@
           "pts": 0
         }
       ],
-      "finished": 1
+      "finished": 2
     },
     "4": {
       "name": "U13 KK Einliða - U13 KK Einliða D",
@@ -7997,6 +8033,23 @@
         {
           "pos": 2,
           "players": [
+            "Sölvi Páll Kvam"
+          ],
+          "teams": [
+            "Afturelding"
+          ],
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-24",
+          "pts": 1
+        },
+        {
+          "pos": 3,
+          "players": [
             "Örvar Þór Einarsson"
           ],
           "teams": [
@@ -8012,37 +8065,20 @@
           "pts": 0
         },
         {
-          "pos": 2,
-          "players": [
-            "Sölvi Páll Kvam"
-          ],
-          "teams": [
-            "Afturelding"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 2,
+          "pos": 4,
           "players": [
             "Adam Símonarson"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "24-30",
           "pts": 0
         },
         {
@@ -8063,7 +8099,7 @@
           "pts": 0
         }
       ],
-      "finished": 1
+      "finished": 2
     },
     "7": {
       "name": "U15 KK Einliða - U15 KK Einliða A",
