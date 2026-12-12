@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T11:45:31.512894+00:00",
-  "last_changed": "Saturday, December 12, 2026 11:42 AM GMT",
+  "last_updated": "2026-12-12T11:50:26.908824+00:00",
+  "last_changed": "Saturday, December 12, 2026 11:49 AM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -6535,8 +6535,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              6
+            ]
+          ],
+          "winner": "side_a",
           "draw": "8"
         },
         {
@@ -7458,8 +7467,17 @@
           ],
           "opponent_team": "Hamar",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              6,
+              15
+            ],
+            [
+              6,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "8"
         },
         {
@@ -9573,14 +9591,14 @@
           "teams": [
             "Hamar"
           ],
-          "played": 2,
-          "won": 2,
+          "played": 3,
+          "won": 3,
           "drawn": 0,
           "lost": 0,
-          "matches": "2-0",
-          "games": "4-2",
-          "points": "85-78",
-          "pts": 2
+          "matches": "3-0",
+          "games": "6-2",
+          "points": "115-90",
+          "pts": 3
         },
         {
           "pos": 2,
@@ -9624,17 +9642,17 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 2,
+          "played": 3,
           "won": 0,
           "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "43-61",
+          "lost": 3,
+          "matches": "0-3",
+          "games": "0-6",
+          "points": "55-91",
           "pts": 0
         }
       ],
-      "finished": 4
+      "finished": 5
     },
     "9": {
       "name": "U15 KK Einliða - U15 KK Einliða F",
