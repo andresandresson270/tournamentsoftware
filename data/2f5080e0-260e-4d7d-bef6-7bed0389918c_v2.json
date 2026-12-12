@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T15:15:26.917346+00:00",
-  "last_changed": "Saturday, December 12, 2026 3:13 PM GMT",
+  "last_updated": "2026-12-12T15:20:30.565131+00:00",
+  "last_changed": "Saturday, December 12, 2026 3:19 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -3328,9 +3328,55 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              8,
+              15
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              16,
+              14
+            ]
+          ],
+          "winner": "side_a",
           "draw": "7"
+        },
+        {
+          "id": "fe184c3e2456aa09",
+          "time": "Sat 12/12/2026 3:00 PM",
+          "round": "Round 3",
+          "event": "U17 KK Einliða - U17 KK Einliða D",
+          "type": "singles",
+          "our_players": [
+            "Huy Hoang Pham"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Karl Oddur Jónasson"
+          ],
+          "opponent_player_teams": [
+            "BH"
+          ],
+          "opponent_team": "BH",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              3
+            ],
+            [
+              15,
+              2
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "16"
         },
         {
           "id": "80e821c19b866d65",
@@ -3376,8 +3422,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              11
+            ],
+            [
+              15,
+              7
+            ]
+          ],
+          "winner": "side_a",
           "draw": "15"
         },
         {
@@ -3402,39 +3457,6 @@
           "result": "",
           "result_games": [],
           "winner": null,
-          "draw": "16"
-        },
-        {
-          "id": "fe184c3e2456aa09",
-          "time": "Sat 12/12/2026 3:00 PM",
-          "round": "Round 3",
-          "event": "U17 KK Einliða - U17 KK Einliða D",
-          "type": "singles",
-          "our_players": [
-            "Huy Hoang Pham"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Karl Oddur Jónasson"
-          ],
-          "opponent_player_teams": [
-            "BH"
-          ],
-          "opponent_team": "BH",
-          "result": "",
-          "result_games": [
-            [
-              15,
-              3
-            ],
-            [
-              15,
-              2
-            ]
-          ],
-          "winner": "side_a",
           "draw": "16"
         },
         {
@@ -6354,30 +6376,6 @@
           "draw": "28"
         },
         {
-          "id": "bd4ff56714f3edf9",
-          "time": "Sat 12/12/2026 3:00 PM",
-          "round": "Round 3",
-          "event": "U17 KK Einliða - U17 KK Einliða D",
-          "type": "singles",
-          "our_players": [
-            "Aron Lindberg Jónasson"
-          ],
-          "our_player_teams": [
-            "BH"
-          ],
-          "opponent_players": [
-            "Krzysztof Wójcik"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "16"
-        },
-        {
           "id": "fe184c3e2456aa09",
           "time": "Sat 12/12/2026 3:00 PM",
           "round": "Round 3",
@@ -6408,6 +6406,30 @@
             ]
           ],
           "winner": "side_b",
+          "draw": "16"
+        },
+        {
+          "id": "bd4ff56714f3edf9",
+          "time": "Sat 12/12/2026 3:00 PM",
+          "round": "Round 3",
+          "event": "U17 KK Einliða - U17 KK Einliða D",
+          "type": "singles",
+          "our_players": [
+            "Aron Lindberg Jónasson"
+          ],
+          "our_player_teams": [
+            "BH"
+          ],
+          "opponent_players": [
+            "Krzysztof Wójcik"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [],
+          "winner": null,
           "draw": "16"
         },
         {
@@ -6455,8 +6477,17 @@
           ],
           "opponent_team": "Hamar",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              7
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "winner": "side_a",
           "draw": "13"
         },
         {
@@ -7754,8 +7785,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              7,
+              15
+            ],
+            [
+              12,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "13"
         },
         {
@@ -10593,14 +10633,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 2,
-          "won": 2,
+          "played": 3,
+          "won": 3,
           "drawn": 0,
           "lost": 0,
-          "matches": "2-0",
-          "games": "4-0",
-          "points": "60-30",
-          "pts": 2
+          "matches": "3-0",
+          "games": "6-1",
+          "points": "99-70",
+          "pts": 3
         },
         {
           "pos": 2,
@@ -10610,13 +10650,13 @@
           "teams": [
             "TBR"
           ],
-          "played": 2,
+          "played": 3,
           "won": 2,
           "drawn": 0,
-          "lost": 0,
-          "matches": "2-0",
-          "games": "4-0",
-          "points": "60-43",
+          "lost": 1,
+          "matches": "2-1",
+          "games": "5-2",
+          "points": "100-82",
           "pts": 2
         },
         {
@@ -10654,7 +10694,7 @@
           "pts": 0
         }
       ],
-      "finished": 5
+      "finished": 6
     },
     "11": {
       "name": "U15 KK Einliða - U15 KK Einliða B",
@@ -11067,14 +11107,14 @@
           "teams": [
             "BH"
           ],
-          "played": 2,
-          "won": 2,
+          "played": 3,
+          "won": 3,
           "drawn": 0,
           "lost": 0,
-          "matches": "2-0",
-          "games": "4-1",
-          "points": "73-58",
-          "pts": 2
+          "matches": "3-0",
+          "games": "6-1",
+          "points": "103-77",
+          "pts": 3
         },
         {
           "pos": 2,
@@ -11118,13 +11158,13 @@
           "teams": [
             "Hamar"
           ],
-          "played": 2,
+          "played": 3,
           "won": 0,
           "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "2-4",
-          "points": "72-79",
+          "lost": 3,
+          "matches": "0-3",
+          "games": "2-6",
+          "points": "91-109",
           "pts": 0
         },
         {
@@ -11145,7 +11185,7 @@
           "pts": 0
         }
       ],
-      "finished": 9
+      "finished": 10
     },
     "14": {
       "name": "U17 KK Einliða - U17 KK Einliða B",
@@ -11242,14 +11282,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-1",
-          "points": "44-39",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-1",
+          "points": "74-57",
+          "pts": 2
         },
         {
           "pos": 2,
@@ -11276,13 +11316,13 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "1-2",
-          "points": "36-43",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "1-4",
+          "points": "54-73",
           "pts": 0
         },
         {
@@ -11303,7 +11343,7 @@
           "pts": 0
         }
       ],
-      "finished": 5
+      "finished": 6
     },
     "16": {
       "name": "U17 KK Einliða - U17 KK Einliða D",
