@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T13:10:27.096018+00:00",
-  "last_changed": "Saturday, December 12, 2026 1:08 PM GMT",
+  "last_updated": "2026-12-12T13:15:32.232198+00:00",
+  "last_changed": "Saturday, December 12, 2026 1:15 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -1953,8 +1953,21 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              13,
+              15
+            ],
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              8
+            ]
+          ],
+          "winner": "side_a",
           "draw": "25"
         },
         {
@@ -2027,8 +2040,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "winner": "side_a",
           "draw": "26"
         },
         {
@@ -2075,8 +2097,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              13,
+              15
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "7"
         },
         {
@@ -2099,8 +2130,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              5
+            ],
+            [
+              15,
+              10
+            ]
+          ],
+          "winner": "side_a",
           "draw": "7"
         },
         {
@@ -8372,8 +8412,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              4,
+              15
+            ],
+            [
+              12,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "26"
         },
         {
@@ -9867,68 +9916,68 @@
           "teams": [
             "TBR"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-15",
+          "pts": 1
         },
         {
-          "pos": 1,
-          "players": [
-            "Khanh Gia Le"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Nam Quoc Nguyen"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-26",
+          "pts": 1
+        },
+        {
+          "pos": 3,
+          "players": [
+            "Khanh Gia Le"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "26-30",
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 4,
           "players": [
             "Baldur Gísli Sigurjónsson"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "15-30",
           "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 2
     },
     "11": {
       "name": "U15 KK Einliða - U15 KK Einliða B",
@@ -11265,14 +11314,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "matches": "1-0",
+          "games": "2-1",
+          "points": "43-29",
+          "pts": 1
         },
         {
           "pos": 3,
@@ -11282,17 +11331,17 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "26-30",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "1-4",
+          "points": "55-73",
           "pts": 0
         }
       ],
-      "finished": 1
+      "finished": 2
     },
     "26": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða B",
@@ -11310,17 +11359,17 @@
           "teams": [
             "TBR"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-16",
+          "pts": 1
         },
         {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Regína Sigurgeirsdóttir"
           ],
@@ -11337,20 +11386,20 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 3,
           "players": [
             "Lóa Sindradóttir"
           ],
           "teams": [
             "Afturelding"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "16-30",
           "pts": 0
         },
         {
@@ -11371,7 +11420,7 @@
           "pts": 0
         }
       ],
-      "finished": 3
+      "finished": 4
     },
     "27": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða C",
