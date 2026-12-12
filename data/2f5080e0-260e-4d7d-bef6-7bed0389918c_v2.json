@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T14:45:36.102384+00:00",
-  "last_changed": "Saturday, December 12, 2026 2:44 PM GMT",
+  "last_updated": "2026-12-12T14:50:37.391304+00:00",
+  "last_changed": "Saturday, December 12, 2026 2:50 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -3035,8 +3035,21 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              10,
+              15
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              15,
+              13
+            ]
+          ],
+          "winner": "side_a",
           "draw": "14"
         },
         {
@@ -9220,8 +9233,21 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              10
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "14"
         },
         {
@@ -10995,14 +11021,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 2,
-          "won": 2,
+          "played": 3,
+          "won": 3,
           "drawn": 0,
           "lost": 0,
-          "matches": "2-0",
-          "games": "4-1",
-          "points": "72-61",
-          "pts": 2
+          "matches": "3-0",
+          "games": "6-2",
+          "points": "112-100",
+          "pts": 3
         },
         {
           "pos": 2,
@@ -11046,17 +11072,17 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 2,
+          "played": 3,
           "won": 0,
           "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "51-67",
+          "lost": 3,
+          "matches": "0-3",
+          "games": "1-6",
+          "points": "90-107",
           "pts": 0
         }
       ],
-      "finished": 4
+      "finished": 5
     },
     "15": {
       "name": "U17 KK Einliða - U17 KK Einliða C",
