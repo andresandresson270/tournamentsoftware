@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T13:50:29.184133+00:00",
-  "last_changed": "Saturday, December 12, 2026 1:47 PM GMT",
+  "last_updated": "2026-12-12T13:55:29.340817+00:00",
+  "last_changed": "Saturday, December 12, 2026 1:52 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -2500,8 +2500,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              10
+            ],
+            [
+              15,
+              9
+            ]
+          ],
+          "winner": "side_a",
           "draw": "17"
         },
         {
@@ -8800,8 +8809,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              10,
+              15
+            ],
+            [
+              9,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "17"
         },
         {
@@ -10952,6 +10970,23 @@
         {
           "pos": 1,
           "players": [
+            "Magnús Bjarki Láruson"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-19",
+          "pts": 1
+        },
+        {
+          "pos": 2,
+          "players": [
             "Ástþór Gauti Þorvaldsson"
           ],
           "teams": [
@@ -10967,41 +11002,7 @@
           "pts": 0
         },
         {
-          "pos": 1,
-          "players": [
-            "Grímur Freyr Björnsson"
-          ],
-          "teams": [
-            "Afturelding"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
-          "players": [
-            "Hai Phuong To"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Tuan Tat"
           ],
@@ -11016,9 +11017,26 @@
           "games": "0-0",
           "points": "0-0",
           "pts": 0
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Grímur Freyr Björnsson"
+          ],
+          "teams": [
+            "Afturelding"
+          ],
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "19-30",
+          "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 1
     },
     "23": {
       "name": "U13 KVK Einliða - U13 KVK Einliða PLAYOFF",
