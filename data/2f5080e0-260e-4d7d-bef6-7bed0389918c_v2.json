@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T10:30:54.318499+00:00",
-  "last_changed": "Saturday, December 12, 2026 10:30 AM GMT",
+  "last_updated": "2026-12-12T10:35:23.348279+00:00",
+  "last_changed": "Saturday, December 12, 2026 10:35 AM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -271,6 +271,39 @@
           "draw": "24"
         },
         {
+          "id": "8e7aa8f5d3a05d5c",
+          "time": "Sat 12/12/2026 10:20 AM",
+          "round": "Round 2",
+          "event": "U13 KK Einliða - U13 KK Einliða F",
+          "type": "singles",
+          "our_players": [
+            "Guðmundur Árnason"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Sölvi Páll Kvam"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              8
+            ],
+            [
+              15,
+              5
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "2"
+        },
+        {
           "id": "6118e6dca14730d6",
           "time": "Sat 12/12/2026 10:20 AM",
           "round": "Round 2",
@@ -314,38 +347,14 @@
           ],
           "opponent_team": "Hamar",
           "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "2"
-        },
-        {
-          "id": "8e7aa8f5d3a05d5c",
-          "time": "Sat 12/12/2026 10:20 AM",
-          "round": "Round 2",
-          "event": "U13 KK Einliða - U13 KK Einliða F",
-          "type": "singles",
-          "our_players": [
-            "Guðmundur Árnason"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Sölvi Páll Kvam"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
           "result_games": [
             [
               15,
-              8
+              3
             ],
             [
               15,
-              5
+              11
             ]
           ],
           "winner": "side_a",
@@ -3451,30 +3460,6 @@
           "draw": "19"
         },
         {
-          "id": "ca7e4cd7d14e7741",
-          "time": "Sat 12/12/2026 10:00 AM",
-          "round": "Round 2",
-          "event": "U13 KVK Einliða - U13 KVK Einliða A",
-          "type": "singles",
-          "our_players": [
-            "Marikó Erla Sigurgeirsdóttir"
-          ],
-          "our_player_teams": [
-            "BH"
-          ],
-          "opponent_players": [
-            "Elena Guðný Hólm Elísdóttir"
-          ],
-          "opponent_player_teams": [
-            "TBS"
-          ],
-          "opponent_team": "TBS",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "18"
-        },
-        {
           "id": "32e3e3406658545e",
           "time": "Sat 12/12/2026 10:00 AM",
           "round": "Round 2",
@@ -3508,6 +3493,43 @@
           "draw": "24"
         },
         {
+          "id": "ca7e4cd7d14e7741",
+          "time": "Sat 12/12/2026 10:00 AM",
+          "round": "Round 2",
+          "event": "U13 KVK Einliða - U13 KVK Einliða A",
+          "type": "singles",
+          "our_players": [
+            "Marikó Erla Sigurgeirsdóttir"
+          ],
+          "our_player_teams": [
+            "BH"
+          ],
+          "opponent_players": [
+            "Elena Guðný Hólm Elísdóttir"
+          ],
+          "opponent_player_teams": [
+            "TBS"
+          ],
+          "opponent_team": "TBS",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              11
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              10,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "18"
+        },
+        {
           "id": "a81a43d321dca7a1",
           "time": "Sat 12/12/2026 10:20 AM",
           "round": "Round 2",
@@ -3527,8 +3549,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              5
+            ],
+            [
+              15,
+              8
+            ]
+          ],
+          "winner": "side_a",
           "draw": "3"
         },
         {
@@ -5624,8 +5655,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              3,
+              15
+            ],
+            [
+              11,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "2"
         },
         {
@@ -6360,30 +6400,6 @@
       ],
       "matches": [
         {
-          "id": "a81a43d321dca7a1",
-          "time": "Sat 12/12/2026 10:20 AM",
-          "round": "Round 2",
-          "event": "U13 KK Einliða - U13 KK Einliða E",
-          "type": "singles",
-          "our_players": [
-            "Kári Kristinn Helgason"
-          ],
-          "our_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_players": [
-            "Maxim Plugari"
-          ],
-          "opponent_player_teams": [
-            "BH"
-          ],
-          "opponent_team": "BH",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "3"
-        },
-        {
           "id": "8e7aa8f5d3a05d5c",
           "time": "Sat 12/12/2026 10:20 AM",
           "round": "Round 2",
@@ -6415,6 +6431,39 @@
           ],
           "winner": "side_b",
           "draw": "2"
+        },
+        {
+          "id": "a81a43d321dca7a1",
+          "time": "Sat 12/12/2026 10:20 AM",
+          "round": "Round 2",
+          "event": "U13 KK Einliða - U13 KK Einliða E",
+          "type": "singles",
+          "our_players": [
+            "Kári Kristinn Helgason"
+          ],
+          "our_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_players": [
+            "Maxim Plugari"
+          ],
+          "opponent_player_teams": [
+            "BH"
+          ],
+          "opponent_team": "BH",
+          "result": "",
+          "result_games": [
+            [
+              5,
+              15
+            ],
+            [
+              8,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "3"
         },
         {
           "id": "e1971cc298a650c8",
@@ -7704,8 +7753,21 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              11,
+              15
+            ],
+            [
+              15,
+              10
+            ],
+            [
+              15,
+              10
+            ]
+          ],
+          "winner": "side_a",
           "draw": "18"
         },
         {
@@ -8273,6 +8335,23 @@
         {
           "pos": 1,
           "players": [
+            "Maxim Plugari"
+          ],
+          "teams": [
+            "BH"
+          ],
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-13",
+          "pts": 1
+        },
+        {
+          "pos": 1,
+          "players": [
             "Emil Bjarki Kaaber"
           ],
           "teams": [
@@ -8288,7 +8367,7 @@
           "pts": 1
         },
         {
-          "pos": 2,
+          "pos": 3,
           "players": [
             "Brynjólfur Árnason"
           ],
@@ -8305,41 +8384,7 @@
           "pts": 1
         },
         {
-          "pos": 3,
-          "players": [
-            "Maxim Plugari"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
           "pos": 4,
-          "players": [
-            "Kári Kristinn Helgason"
-          ],
-          "teams": [
-            "Afturelding"
-          ],
-          "played": 1,
-          "won": 0,
-          "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "14-30",
-          "pts": 0
-        },
-        {
-          "pos": 5,
           "players": [
             "Ragnar Enno Kyas"
           ],
@@ -8354,9 +8399,26 @@
           "games": "0-2",
           "points": "13-30",
           "pts": 0
+        },
+        {
+          "pos": 5,
+          "players": [
+            "Kári Kristinn Helgason"
+          ],
+          "teams": [
+            "Afturelding"
+          ],
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "matches": "0-2",
+          "games": "0-4",
+          "points": "27-60",
+          "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 3
     },
     "2": {
       "name": "U13 KK Einliða - U13 KK Einliða F",
@@ -8386,6 +8448,23 @@
         {
           "pos": 2,
           "players": [
+            "Kevin Mac Vu"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "1-1",
+          "games": "2-2",
+          "points": "49-45",
+          "pts": 1
+        },
+        {
+          "pos": 3,
+          "players": [
             "Sölvi Páll Kvam"
           ],
           "teams": [
@@ -8399,23 +8478,6 @@
           "games": "2-2",
           "points": "43-54",
           "pts": 1
-        },
-        {
-          "pos": 3,
-          "players": [
-            "Örvar Þór Einarsson"
-          ],
-          "teams": [
-            "Hamar"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
         },
         {
           "pos": 4,
@@ -8437,10 +8499,10 @@
         {
           "pos": 5,
           "players": [
-            "Kevin Mac Vu"
+            "Örvar Þór Einarsson"
           ],
           "teams": [
-            "TBR"
+            "Hamar"
           ],
           "played": 1,
           "won": 0,
@@ -8448,11 +8510,11 @@
           "lost": 1,
           "matches": "0-1",
           "games": "0-2",
-          "points": "19-31",
+          "points": "14-30",
           "pts": 0
         }
       ],
-      "finished": 3
+      "finished": 4
     },
     "7": {
       "name": "U15 KK Einliða - U15 KK Einliða A",
@@ -9398,14 +9460,14 @@
           "teams": [
             "TBS"
           ],
-          "played": 1,
-          "won": 0,
+          "played": 2,
+          "won": 1,
           "drawn": 0,
           "lost": 1,
-          "matches": "0-1",
-          "games": "1-2",
-          "points": "43-43",
-          "pts": 0
+          "matches": "1-1",
+          "games": "3-3",
+          "points": "84-78",
+          "pts": 1
         },
         {
           "pos": 4,
@@ -9415,17 +9477,17 @@
           "teams": [
             "BH"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "1-2",
-          "points": "26-43",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "2-4",
+          "points": "61-84",
           "pts": 0
         }
       ],
-      "finished": 3
+      "finished": 4
     },
     "19": {
       "name": "U13 KVK Einliða - U13 KVK Einliða B",
