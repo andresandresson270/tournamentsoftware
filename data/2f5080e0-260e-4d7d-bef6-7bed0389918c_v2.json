@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T09:50:37.182157+00:00",
-  "last_changed": "Saturday, December 12, 2026 9:48 AM GMT",
+  "last_updated": "2026-12-12T09:55:22.691552+00:00",
+  "last_changed": "Saturday, December 12, 2026 9:54 AM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -7270,8 +7270,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              9
+            ],
+            [
+              15,
+              9
+            ]
+          ],
+          "winner": "side_a",
           "draw": "8"
         }
       ]
@@ -8450,17 +8459,17 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-18",
+          "pts": 1
         },
         {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Óliver Nói Búason"
           ],
@@ -8477,7 +8486,7 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Arnar Gauti Kristinsson"
           ],
@@ -8494,24 +8503,24 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 4,
           "players": [
             "Kristófer Davíð Georgsson"
           ],
           "teams": [
             "Afturelding"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "18-30",
           "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 1
     },
     "9": {
       "name": "U15 KK Einliða - U15 KK Einliða F",
