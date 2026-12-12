@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T13:25:25.880514+00:00",
-  "last_changed": "Saturday, December 12, 2026 1:22 PM GMT",
+  "last_updated": "2026-12-12T13:40:30.017453+00:00",
+  "last_changed": "Saturday, December 12, 2026 1:36 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -2197,8 +2197,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              10
+            ]
+          ],
+          "winner": "side_a",
           "draw": "11"
         },
         {
@@ -5363,8 +5372,21 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              16,
+              14
+            ],
+            [
+              12,
+              15
+            ],
+            [
+              12,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "28"
         },
         {
@@ -5459,8 +5481,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              13,
+              15
+            ],
+            [
+              11,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "29"
         },
         {
@@ -8494,8 +8525,21 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              14,
+              16
+            ],
+            [
+              15,
+              12
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "winner": "side_a",
           "draw": "28"
         },
         {
@@ -10044,17 +10088,17 @@
           "teams": [
             "TBR"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-16",
+          "pts": 1
         },
         {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Kári Bjarni Kristjánsson"
           ],
@@ -10071,20 +10115,20 @@
           "pts": 0
         },
         {
-          "pos": 1,
+          "pos": 3,
           "players": [
             "Phong Hai Ngyen"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "16-30",
           "pts": 0
         },
         {
@@ -10105,7 +10149,7 @@
           "pts": 0
         }
       ],
-      "finished": 3
+      "finished": 4
     },
     "12": {
       "name": "U15 KK Einliða - U15 KK Einliða C",
@@ -11600,14 +11644,14 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "matches": "1-0",
+          "games": "2-1",
+          "points": "44-40",
+          "pts": 1
         },
         {
           "pos": 3,
@@ -11634,17 +11678,17 @@
           "teams": [
             "BH"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "16-30",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "1-4",
+          "points": "56-74",
           "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 3
     },
     "29": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða E",
@@ -11656,6 +11700,23 @@
       "standings": [
         {
           "pos": 1,
+          "players": [
+            "Margrét Birta Snorradóttir"
+          ],
+          "teams": [
+            "BH"
+          ],
+          "played": 2,
+          "won": 2,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "2-0",
+          "games": "4-0",
+          "points": "60-47",
+          "pts": 2
+        },
+        {
+          "pos": 2,
           "players": [
             "Emilía Ebba Björnsdóttir"
           ],
@@ -11672,23 +11733,6 @@
           "pts": 1
         },
         {
-          "pos": 2,
-          "players": [
-            "Margrét Birta Snorradóttir"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 1,
-          "won": 1,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-23",
-          "pts": 1
-        },
-        {
           "pos": 3,
           "players": [
             "Hafdís Sara Bragadóttir"
@@ -11696,13 +11740,13 @@
           "teams": [
             "BH"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "24-30",
           "pts": 0
         },
         {
@@ -11740,7 +11784,7 @@
           "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 3
     }
   }
 }
