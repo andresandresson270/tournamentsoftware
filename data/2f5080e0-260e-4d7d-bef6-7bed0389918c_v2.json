@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T13:20:28.714954+00:00",
-  "last_changed": "Saturday, December 12, 2026 1:19 PM GMT",
+  "last_updated": "2026-12-12T13:25:25.880514+00:00",
+  "last_changed": "Saturday, December 12, 2026 1:22 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -5311,30 +5311,6 @@
           "draw": "10"
         },
         {
-          "id": "9685ff58b24e6f28",
-          "time": "Sat 12/12/2026 1:00 PM",
-          "round": "Round 1",
-          "event": "U15/U17 KVK Einliða - U15/U17 KVK Einliða D",
-          "type": "singles",
-          "our_players": [
-            "Sandra Rós Guðmundsdóttir"
-          ],
-          "our_player_teams": [
-            "BH"
-          ],
-          "opponent_players": [
-            "Sóldís Ósk Haraldsdóttir"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "28"
-        },
-        {
           "id": "e96ca1dce4e310cd",
           "time": "Sat 12/12/2026 1:00 PM",
           "round": "Round 1",
@@ -5365,6 +5341,30 @@
             ]
           ],
           "winner": "side_a",
+          "draw": "28"
+        },
+        {
+          "id": "9685ff58b24e6f28",
+          "time": "Sat 12/12/2026 1:00 PM",
+          "round": "Round 1",
+          "event": "U15/U17 KVK Einliða - U15/U17 KVK Einliða D",
+          "type": "singles",
+          "our_players": [
+            "Sandra Rós Guðmundsdóttir"
+          ],
+          "our_player_teams": [
+            "BH"
+          ],
+          "opponent_players": [
+            "Sóldís Ósk Haraldsdóttir"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [],
+          "winner": null,
           "draw": "28"
         },
         {
@@ -8457,8 +8457,21 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              14,
+              16
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              11,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "10"
         },
         {
@@ -10206,14 +10219,14 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 3,
-          "won": 2,
+          "played": 4,
+          "won": 3,
           "drawn": 0,
           "lost": 1,
-          "matches": "2-1",
-          "games": "5-3",
-          "points": "109-96",
-          "pts": 2
+          "matches": "3-1",
+          "games": "7-4",
+          "points": "153-136",
+          "pts": 3
         },
         {
           "pos": 3,
@@ -10223,13 +10236,13 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 3,
+          "played": 4,
           "won": 1,
           "drawn": 0,
-          "lost": 2,
-          "matches": "1-2",
-          "games": "3-4",
-          "points": "79-93",
+          "lost": 3,
+          "matches": "1-3",
+          "games": "4-6",
+          "points": "119-137",
           "pts": 1
         },
         {
@@ -10267,7 +10280,7 @@
           "pts": 1
         }
       ],
-      "finished": 9
+      "finished": 10
     },
     "8": {
       "name": "U15 KK Einliða - U15 KK Einliða E",
