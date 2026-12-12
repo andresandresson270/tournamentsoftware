@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T13:45:31.102985+00:00",
-  "last_changed": "Saturday, December 12, 2026 1:45 PM GMT",
+  "last_updated": "2026-12-12T13:50:29.184133+00:00",
+  "last_changed": "Saturday, December 12, 2026 1:47 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -5635,8 +5635,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              8
+            ],
+            [
+              15,
+              5
+            ]
+          ],
+          "winner": "side_a",
           "draw": "16"
         },
         {
@@ -10903,34 +10912,34 @@
           "teams": [
             "BH"
           ],
-          "played": 1,
-          "won": 0,
+          "played": 2,
+          "won": 1,
           "drawn": 0,
           "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "9-30",
-          "pts": 0
+          "matches": "1-1",
+          "games": "2-2",
+          "points": "39-43",
+          "pts": 1
         },
         {
-          "pos": 3,
+          "pos": 4,
           "players": [
             "Karl Oddur Jónasson"
           ],
           "teams": [
             "BH"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "9-30",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "0-4",
+          "points": "22-60",
           "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 3
     },
     "17": {
       "name": "U19 KK Einliða - U19 KK Einliða A",
