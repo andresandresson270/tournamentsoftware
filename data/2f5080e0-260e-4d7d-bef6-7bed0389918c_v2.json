@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T14:40:31.525874+00:00",
-  "last_changed": "Saturday, December 12, 2026 2:38 PM GMT",
+  "last_updated": "2026-12-12T14:45:36.102384+00:00",
+  "last_changed": "Saturday, December 12, 2026 2:44 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -3002,8 +3002,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              13
+            ]
+          ],
+          "winner": "side_a",
           "draw": "26"
         },
         {
@@ -9178,8 +9187,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              6,
+              15
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "26"
         },
         {
@@ -11867,14 +11885,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 0,
+          "played": 2,
+          "won": 1,
           "drawn": 0,
           "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "24-30",
-          "pts": 0
+          "matches": "1-1",
+          "games": "2-2",
+          "points": "54-49",
+          "pts": 1
         },
         {
           "pos": 3,
@@ -11884,13 +11902,13 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "16-30",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "0-4",
+          "points": "35-60",
           "pts": 0
         },
         {
@@ -11911,7 +11929,7 @@
           "pts": 0
         }
       ],
-      "finished": 5
+      "finished": 6
     },
     "27": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða C",
