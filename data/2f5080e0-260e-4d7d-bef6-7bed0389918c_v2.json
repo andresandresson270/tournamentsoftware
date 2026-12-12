@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T10:15:31.426492+00:00",
-  "last_changed": "Saturday, December 12, 2026 10:15 AM GMT",
+  "last_updated": "2026-12-12T10:20:31.298267+00:00",
+  "last_changed": "Saturday, December 12, 2026 10:20 AM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -65,6 +65,39 @@
       ],
       "matches": [
         {
+          "id": "90cfd14116d30fba",
+          "time": "Sat 12/12/2026 10:00 AM",
+          "round": "Round 2",
+          "event": "U13 KVK Einliða - U13 KVK Einliða D",
+          "type": "singles",
+          "our_players": [
+            "Lára Kristín Benediktsdóttir"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Sóldís Eva Sigurðardóttir"
+          ],
+          "opponent_player_teams": [
+            "Hamar"
+          ],
+          "opponent_team": "Hamar",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              6
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "20"
+        },
+        {
           "id": "ca3f4266e7a90522",
           "time": "Sat 12/12/2026 10:00 AM",
           "round": "Round 2",
@@ -84,8 +117,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              8
+            ]
+          ],
+          "winner": "side_a",
           "draw": "21"
         },
         {
@@ -137,39 +179,6 @@
           "draw": "18"
         },
         {
-          "id": "90cfd14116d30fba",
-          "time": "Sat 12/12/2026 10:00 AM",
-          "round": "Round 2",
-          "event": "U13 KVK Einliða - U13 KVK Einliða D",
-          "type": "singles",
-          "our_players": [
-            "Lára Kristín Benediktsdóttir"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Sóldís Eva Sigurðardóttir"
-          ],
-          "opponent_player_teams": [
-            "Hamar"
-          ],
-          "opponent_team": "Hamar",
-          "result": "",
-          "result_games": [
-            [
-              15,
-              6
-            ],
-            [
-              15,
-              6
-            ]
-          ],
-          "winner": "side_a",
-          "draw": "20"
-        },
-        {
           "id": "64b47d28e3d78957",
           "time": "Sat 12/12/2026 10:00 AM",
           "round": "Round 2",
@@ -189,8 +198,21 @@
           ],
           "opponent_team": "Hamar",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              8,
+              15
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "24"
         },
         {
@@ -1687,6 +1709,31 @@
           "draw": "29"
         },
         {
+          "id": "b7ca8efb3ec6825e",
+          "time": "Sat 12/12/2026 1:40 PM",
+          "round": "Round 2",
+          "event": "U15/U17 KVK Einliða - U15/U17 KVK Einliða B",
+          "type": "singles",
+          "our_players": [
+            "Aldís Davíðsdóttir"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Lóa Sindradóttir"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [],
+          "winner": "side_b",
+          "draw": "26",
+          "walkover": true
+        },
+        {
           "id": "7e2234125e22e842",
           "time": "Sat 12/12/2026 1:40 PM",
           "round": "Round 2",
@@ -1829,31 +1876,6 @@
           "result_games": [],
           "winner": null,
           "draw": "26"
-        },
-        {
-          "id": "b7ca8efb3ec6825e",
-          "time": "Sat 12/12/2026 1:40 PM",
-          "round": "Round 2",
-          "event": "U15/U17 KVK Einliða - U15/U17 KVK Einliða B",
-          "type": "singles",
-          "our_players": [
-            "Aldís Davíðsdóttir"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Lóa Sindradóttir"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [],
-          "winner": "side_b",
-          "draw": "26",
-          "walkover": true
         },
         {
           "id": "4f33e385355c8471",
@@ -2026,6 +2048,31 @@
           "draw": "29"
         },
         {
+          "id": "80d9939e1e3461e0",
+          "time": "Sat 12/12/2026 2:20 PM",
+          "round": "Round 3",
+          "event": "U15/U17 KVK Einliða - U15/U17 KVK Einliða B",
+          "type": "singles",
+          "our_players": [
+            "Anna Lísbet Steinsdóttir"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Aldís Davíðsdóttir"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [],
+          "winner": "side_a",
+          "draw": "26",
+          "walkover": true
+        },
+        {
           "id": "3d2b22f575619f1f",
           "time": "Sat 12/12/2026 2:20 PM",
           "round": "Round 2",
@@ -2096,31 +2143,6 @@
           "result_games": [],
           "winner": null,
           "draw": "17"
-        },
-        {
-          "id": "80d9939e1e3461e0",
-          "time": "Sat 12/12/2026 2:20 PM",
-          "round": "Round 3",
-          "event": "U15/U17 KVK Einliða - U15/U17 KVK Einliða B",
-          "type": "singles",
-          "our_players": [
-            "Anna Lísbet Steinsdóttir"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Aldís Davíðsdóttir"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": "side_a",
-          "draw": "26",
-          "walkover": true
         },
         {
           "id": "127ffb83c2b7d49d",
@@ -3309,8 +3331,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              6,
+              15
+            ],
+            [
+              8,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "21"
         },
         {
@@ -3381,8 +3412,17 @@
           ],
           "opponent_team": "Hamar",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              12
+            ],
+            [
+              16,
+              14
+            ]
+          ],
+          "winner": "side_a",
           "draw": "19"
         },
         {
@@ -5404,30 +5444,6 @@
       ],
       "matches": [
         {
-          "id": "1e2c0cfabcd39a72",
-          "time": "Sat 12/12/2026 10:00 AM",
-          "round": "Round 2",
-          "event": "U13 KVK Einliða - U13 KVK Einliða B",
-          "type": "singles",
-          "our_players": [
-            "Elísabet Pàla Bjarkadóttir"
-          ],
-          "our_player_teams": [
-            "Hamar"
-          ],
-          "opponent_players": [
-            "Heiðrún Hekla Erlendsdóttir"
-          ],
-          "opponent_player_teams": [
-            "BH"
-          ],
-          "opponent_team": "BH",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "19"
-        },
-        {
           "id": "90cfd14116d30fba",
           "time": "Sat 12/12/2026 10:00 AM",
           "round": "Round 2",
@@ -5461,6 +5477,39 @@
           "draw": "20"
         },
         {
+          "id": "1e2c0cfabcd39a72",
+          "time": "Sat 12/12/2026 10:00 AM",
+          "round": "Round 2",
+          "event": "U13 KVK Einliða - U13 KVK Einliða B",
+          "type": "singles",
+          "our_players": [
+            "Elísabet Pàla Bjarkadóttir"
+          ],
+          "our_player_teams": [
+            "Hamar"
+          ],
+          "opponent_players": [
+            "Heiðrún Hekla Erlendsdóttir"
+          ],
+          "opponent_player_teams": [
+            "BH"
+          ],
+          "opponent_team": "BH",
+          "result": "",
+          "result_games": [
+            [
+              12,
+              15
+            ],
+            [
+              14,
+              16
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "19"
+        },
+        {
           "id": "64b47d28e3d78957",
           "time": "Sat 12/12/2026 10:00 AM",
           "round": "Round 2",
@@ -5480,8 +5529,21 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              8
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              15,
+              13
+            ]
+          ],
+          "winner": "side_a",
           "draw": "24"
         },
         {
@@ -6986,6 +7048,31 @@
           "draw": "27"
         },
         {
+          "id": "b7ca8efb3ec6825e",
+          "time": "Sat 12/12/2026 1:40 PM",
+          "round": "Round 2",
+          "event": "U15/U17 KVK Einliða - U15/U17 KVK Einliða B",
+          "type": "singles",
+          "our_players": [
+            "Lóa Sindradóttir"
+          ],
+          "our_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_players": [
+            "Aldís Davíðsdóttir"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [],
+          "winner": "side_a",
+          "draw": "26",
+          "walkover": true
+        },
+        {
           "id": "7e2234125e22e842",
           "time": "Sat 12/12/2026 1:40 PM",
           "round": "Round 2",
@@ -7032,31 +7119,6 @@
           "result_games": [],
           "winner": null,
           "draw": "17"
-        },
-        {
-          "id": "b7ca8efb3ec6825e",
-          "time": "Sat 12/12/2026 1:40 PM",
-          "round": "Round 2",
-          "event": "U15/U17 KVK Einliða - U15/U17 KVK Einliða B",
-          "type": "singles",
-          "our_players": [
-            "Lóa Sindradóttir"
-          ],
-          "our_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_players": [
-            "Aldís Davíðsdóttir"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": "side_a",
-          "draw": "26",
-          "walkover": true
         },
         {
           "id": "359dc8a778d41dfb",
@@ -9296,14 +9358,14 @@
           "teams": [
             "BH"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-1",
-          "points": "47-42",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-1",
+          "points": "78-68",
+          "pts": 2
         },
         {
           "pos": 2,
@@ -9313,13 +9375,13 @@
           "teams": [
             "Hamar"
           ],
-          "played": 1,
+          "played": 2,
           "won": 1,
           "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-1",
-          "points": "39-37",
+          "lost": 1,
+          "matches": "1-1",
+          "games": "2-3",
+          "points": "65-68",
           "pts": 1
         },
         {
@@ -9357,7 +9419,7 @@
           "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 3
     },
     "21": {
       "name": "U13 KVK Einliða - U13 KVK Einliða C1",
@@ -9370,36 +9432,36 @@
         {
           "pos": 1,
           "players": [
-            "Fríða L Rögnvaldsdóttir Krueger"
+            "Ástrós Birta Samúelsdóttir"
           ],
           "teams": [
-            "BH"
+            "TBR"
           ],
           "played": 1,
           "won": 1,
           "drawn": 0,
           "lost": 0,
           "matches": "1-0",
-          "games": "2-1",
-          "points": "46-42",
+          "games": "2-0",
+          "points": "30-14",
           "pts": 1
         },
         {
           "pos": 2,
           "players": [
-            "Ástrós Birta Samúelsdóttir"
+            "Fríða L Rögnvaldsdóttir Krueger"
           ],
           "teams": [
-            "TBR"
+            "BH"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 2,
+          "won": 1,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "lost": 1,
+          "matches": "1-1",
+          "games": "2-3",
+          "points": "60-72",
+          "pts": 1
         },
         {
           "pos": 3,
@@ -9419,7 +9481,7 @@
           "pts": 0
         }
       ],
-      "finished": 1
+      "finished": 2
     },
     "22": {
       "name": "U13 KVK Einliða - U13 KVK Einliða C2",
@@ -9556,23 +9618,6 @@
         {
           "pos": 1,
           "players": [
-            "Ása Van Der Molen"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 1,
-          "won": 1,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-11",
-          "pts": 1
-        },
-        {
-          "pos": 2,
-          "players": [
             "Saga Indriðadóttir"
           ],
           "teams": [
@@ -9588,6 +9633,23 @@
           "pts": 1
         },
         {
+          "pos": 2,
+          "players": [
+            "Ása Van Der Molen"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "1-1",
+          "games": "3-2",
+          "points": "66-52",
+          "pts": 1
+        },
+        {
           "pos": 3,
           "players": [
             "Magdalena Sigurjónsdóttir"
@@ -9595,14 +9657,14 @@
           "teams": [
             "Hamar"
           ],
-          "played": 1,
-          "won": 0,
+          "played": 2,
+          "won": 1,
           "drawn": 0,
           "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "21-31",
-          "pts": 0
+          "matches": "1-1",
+          "games": "2-3",
+          "points": "62-67",
+          "pts": 1
         },
         {
           "pos": 4,
@@ -9622,7 +9684,7 @@
           "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 3
     },
     "25": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða A",
