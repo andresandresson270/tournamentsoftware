@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T12:15:29.984864+00:00",
-  "last_changed": "Saturday, December 12, 2026 12:12 PM GMT",
+  "last_updated": "2026-12-12T12:20:31.950195+00:00",
+  "last_changed": "Saturday, December 12, 2026 12:19 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -1229,6 +1229,39 @@
           "draw": "3"
         },
         {
+          "id": "b70278ce830e33cc",
+          "time": "Sat 12/12/2026 12:00 PM",
+          "round": "Round 4",
+          "event": "U13 KK Einliða - U13 KK Einliða F",
+          "type": "singles",
+          "our_players": [
+            "Kevin Mac Vu"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Sölvi Páll Kvam"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [
+            [
+              8,
+              15
+            ],
+            [
+              7,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "2"
+        },
+        {
           "id": "5c8c235517e1270d",
           "time": "Sat 12/12/2026 12:00 PM",
           "round": "Round 1",
@@ -1248,8 +1281,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              13,
+              15
+            ],
+            [
+              12,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "23"
         },
         {
@@ -1320,42 +1362,18 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "3"
-        },
-        {
-          "id": "b70278ce830e33cc",
-          "time": "Sat 12/12/2026 12:00 PM",
-          "round": "Round 4",
-          "event": "U13 KK Einliða - U13 KK Einliða F",
-          "type": "singles",
-          "our_players": [
-            "Kevin Mac Vu"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Sölvi Páll Kvam"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
           "result_games": [
             [
-              8,
+              9,
               15
             ],
             [
-              7,
+              3,
               15
             ]
           ],
           "winner": "side_b",
-          "draw": "2"
+          "draw": "3"
         },
         {
           "id": "c0552fc956e234f5",
@@ -1377,8 +1395,21 @@
           ],
           "opponent_team": "Hamar",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              16,
+              14
+            ],
+            [
+              15,
+              17
+            ],
+            [
+              12,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "2"
         },
         {
@@ -1474,8 +1505,9 @@
           "opponent_team": "TBR",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "15"
+          "winner": "side_b",
+          "draw": "15",
+          "walkover": true
         },
         {
           "id": "dde01a17e1261942",
@@ -4621,8 +4653,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              13
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "winner": "side_a",
           "draw": "23"
         },
         {
@@ -4669,8 +4710,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              9
+            ],
+            [
+              15,
+              3
+            ]
+          ],
+          "winner": "side_a",
           "draw": "3"
         },
         {
@@ -5463,8 +5513,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "winner": "side_a",
           "draw": "28"
         },
         {
@@ -6690,8 +6749,21 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              14,
+              16
+            ],
+            [
+              17,
+              15
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "winner": "side_a",
           "draw": "2"
         },
         {
@@ -9253,6 +9325,23 @@
         {
           "pos": 1,
           "players": [
+            "Maxim Plugari"
+          ],
+          "teams": [
+            "BH"
+          ],
+          "played": 3,
+          "won": 3,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "3-0",
+          "games": "6-1",
+          "points": "113-76",
+          "pts": 3
+        },
+        {
+          "pos": 2,
+          "players": [
             "Emil Bjarki Kaaber"
           ],
           "teams": [
@@ -9266,23 +9355,6 @@
           "games": "7-2",
           "points": "141-96",
           "pts": 3
-        },
-        {
-          "pos": 2,
-          "players": [
-            "Maxim Plugari"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 2,
-          "won": 2,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "2-0",
-          "games": "4-1",
-          "points": "83-64",
-          "pts": 2
         },
         {
           "pos": 3,
@@ -9309,13 +9381,13 @@
           "teams": [
             "TBR"
           ],
-          "played": 2,
+          "played": 3,
           "won": 0,
           "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "36-60",
+          "lost": 3,
+          "matches": "0-3",
+          "games": "0-6",
+          "points": "48-90",
           "pts": 0
         },
         {
@@ -9336,7 +9408,7 @@
           "pts": 0
         }
       ],
-      "finished": 7
+      "finished": 8
     },
     "2": {
       "name": "U13 KK Einliða - U13 KK Einliða F",
@@ -9400,39 +9472,39 @@
         {
           "pos": 4,
           "players": [
-            "Adam Símonarson"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 2,
-          "won": 0,
-          "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "39-60",
-          "pts": 0
-        },
-        {
-          "pos": 5,
-          "players": [
             "Örvar Þór Einarsson"
           ],
           "teams": [
             "Hamar"
           ],
-          "played": 2,
-          "won": 0,
+          "played": 3,
+          "won": 1,
           "drawn": 0,
           "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "31-60",
+          "matches": "1-2",
+          "games": "2-5",
+          "points": "77-103",
+          "pts": 1
+        },
+        {
+          "pos": 5,
+          "players": [
+            "Adam Símonarson"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 3,
+          "won": 0,
+          "drawn": 0,
+          "lost": 3,
+          "matches": "0-3",
+          "games": "1-6",
+          "points": "82-106",
           "pts": 0
         }
       ],
-      "finished": 7
+      "finished": 8
     },
     "7": {
       "name": "U15 KK Einliða - U15 KK Einliða A",
@@ -10094,23 +10166,6 @@
         {
           "pos": 1,
           "players": [
-            "Helgi Steinar Heiðarsson"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
-          "players": [
             "Bragi Sumarliði M. Eliassen"
           ],
           "teams": [
@@ -10158,9 +10213,26 @@
           "games": "0-0",
           "points": "0-0",
           "pts": 0
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Helgi Steinar Heiðarsson"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "0-0",
+          "games": "0-0",
+          "points": "0-0",
+          "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 1
     },
     "16": {
       "name": "U17 KK Einliða - U17 KK Einliða D",
@@ -11068,17 +11140,17 @@
           "teams": [
             "BH"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-16",
+          "pts": 1
         },
         {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Sóldís Ósk Haraldsdóttir"
           ],
@@ -11095,24 +11167,7 @@
           "pts": 0
         },
         {
-          "pos": 1,
-          "players": [
-            "Sandra Rós Guðmundsdóttir"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
+          "pos": 2,
           "players": [
             "Hang Thanh Nguyen"
           ],
@@ -11127,9 +11182,26 @@
           "games": "0-0",
           "points": "0-0",
           "pts": 0
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Sandra Rós Guðmundsdóttir"
+          ],
+          "teams": [
+            "BH"
+          ],
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "16-30",
+          "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 1
     },
     "29": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða E",
