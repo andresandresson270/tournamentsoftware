@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T14:15:29.435273+00:00",
-  "last_changed": "Saturday, December 12, 2026 2:12 PM GMT",
+  "last_updated": "2026-12-12T14:25:22.983056+00:00",
+  "last_changed": "Saturday, December 12, 2026 2:24 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -2731,30 +2731,6 @@
           "draw": "7"
         },
         {
-          "id": "2400289f5e1a2086",
-          "time": "Sat 12/12/2026 2:00 PM",
-          "round": "Round 2",
-          "event": "U15 KK Einliða - U15 KK Einliða B",
-          "type": "singles",
-          "our_players": [
-            "Phong Hai Ngyen"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Kári Bjarni Kristjánsson"
-          ],
-          "opponent_player_teams": [
-            "BH"
-          ],
-          "opponent_team": "BH",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "11"
-        },
-        {
           "id": "4ed6daf3a4954763",
           "time": "Sat 12/12/2026 2:00 PM",
           "round": "Round 3",
@@ -2788,6 +2764,30 @@
           "draw": "27"
         },
         {
+          "id": "2400289f5e1a2086",
+          "time": "Sat 12/12/2026 2:00 PM",
+          "round": "Round 2",
+          "event": "U15 KK Einliða - U15 KK Einliða B",
+          "type": "singles",
+          "our_players": [
+            "Phong Hai Ngyen"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Kári Bjarni Kristjánsson"
+          ],
+          "opponent_player_teams": [
+            "BH"
+          ],
+          "opponent_team": "BH",
+          "result": "",
+          "result_games": [],
+          "winner": null,
+          "draw": "11"
+        },
+        {
           "id": "52c94fa8c7eb24ec",
           "time": "Sat 12/12/2026 2:00 PM",
           "round": "Round 3",
@@ -2807,8 +2807,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              11,
+              15
+            ],
+            [
+              7,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "29"
         },
         {
@@ -5781,8 +5790,21 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              10
+            ],
+            [
+              12,
+              15
+            ],
+            [
+              15,
+              9
+            ]
+          ],
+          "winner": "side_a",
           "draw": "13"
         },
         {
@@ -5805,8 +5827,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              11
+            ],
+            [
+              15,
+              10
+            ]
+          ],
+          "winner": "side_a",
           "draw": "27"
         },
         {
@@ -5829,8 +5860,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              5
+            ],
+            [
+              15,
+              2
+            ]
+          ],
+          "winner": "side_a",
           "draw": "29"
         },
         {
@@ -8935,8 +8975,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              11,
+              15
+            ],
+            [
+              10,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "27"
         },
         {
@@ -10735,14 +10784,14 @@
           "teams": [
             "BH"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "31-24",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-1",
+          "points": "73-58",
+          "pts": 2
         },
         {
           "pos": 2,
@@ -10752,13 +10801,13 @@
           "teams": [
             "BH"
           ],
-          "played": 1,
+          "played": 2,
           "won": 1,
           "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-1",
-          "points": "36-40",
+          "lost": 1,
+          "matches": "1-1",
+          "games": "3-3",
+          "points": "70-82",
           "pts": 1
         },
         {
@@ -10813,7 +10862,7 @@
           "pts": 0
         }
       ],
-      "finished": 7
+      "finished": 8
     },
     "14": {
       "name": "U17 KK Einliða - U17 KK Einliða B",
@@ -11800,14 +11849,14 @@
           "teams": [
             "BH"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-1",
-          "points": "41-38",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-1",
+          "points": "71-59",
+          "pts": 2
         },
         {
           "pos": 3,
@@ -11851,17 +11900,17 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 2,
+          "played": 3,
           "won": 0,
           "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "1-4",
-          "points": "51-74",
+          "lost": 3,
+          "matches": "0-3",
+          "games": "1-6",
+          "points": "72-104",
           "pts": 0
         }
       ],
-      "finished": 5
+      "finished": 6
     },
     "28": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða D",
@@ -11970,24 +12019,41 @@
         {
           "pos": 2,
           "players": [
-            "Emilía Ebba Björnsdóttir"
+            "Emilíanna Katrín Eysteinsdóttir"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 3,
+          "won": 2,
           "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-15",
-          "pts": 1
+          "lost": 1,
+          "matches": "2-1",
+          "games": "4-2",
+          "points": "83-65",
+          "pts": 2
         },
         {
           "pos": 3,
           "players": [
-            "Emilíanna Katrín Eysteinsdóttir"
+            "Hafdís Sara Bragadóttir"
+          ],
+          "teams": [
+            "BH"
+          ],
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "1-1",
+          "games": "2-2",
+          "points": "54-37",
+          "pts": 1
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Emilía Ebba Björnsdóttir"
           ],
           "teams": [
             "TBR"
@@ -11998,25 +12064,8 @@
           "lost": 1,
           "matches": "1-1",
           "games": "2-2",
-          "points": "53-47",
+          "points": "48-45",
           "pts": 1
-        },
-        {
-          "pos": 4,
-          "players": [
-            "Hafdís Sara Bragadóttir"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 1,
-          "won": 0,
-          "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "24-30",
-          "pts": 0
         },
         {
           "pos": 5,
@@ -12026,17 +12075,17 @@
           "teams": [
             "BH"
           ],
-          "played": 2,
+          "played": 3,
           "won": 0,
           "drawn": 0,
-          "lost": 2,
-          "matches": "0-2",
-          "games": "0-4",
-          "points": "32-60",
+          "lost": 3,
+          "matches": "0-3",
+          "games": "0-6",
+          "points": "39-90",
           "pts": 0
         }
       ],
-      "finished": 4
+      "finished": 6
     }
   }
 }
