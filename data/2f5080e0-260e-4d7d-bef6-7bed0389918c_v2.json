@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T10:05:23.583220+00:00",
-  "last_changed": "Saturday, December 12, 2026 10:04 AM GMT",
+  "last_updated": "2026-12-12T10:15:31.426492+00:00",
+  "last_changed": "Saturday, December 12, 2026 10:15 AM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -156,8 +156,17 @@
           ],
           "opponent_team": "Hamar",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              6
+            ]
+          ],
+          "winner": "side_a",
           "draw": "20"
         },
         {
@@ -1409,8 +1418,9 @@
           "opponent_team": "TBR",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "26"
+          "winner": "side_a",
+          "draw": "26",
+          "walkover": true
         },
         {
           "id": "60251a2c0415b111",
@@ -1841,8 +1851,9 @@
           "opponent_team": "Afturelding",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "26"
+          "winner": "side_b",
+          "draw": "26",
+          "walkover": true
         },
         {
           "id": "4f33e385355c8471",
@@ -2107,8 +2118,9 @@
           "opponent_team": "TBR",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "26"
+          "winner": "side_a",
+          "draw": "26",
+          "walkover": true
         },
         {
           "id": "127ffb83c2b7d49d",
@@ -3136,54 +3148,6 @@
           "draw": "4"
         },
         {
-          "id": "a8e0c3bc6e401ea2",
-          "time": "Sat 12/12/2026 9:40 AM",
-          "round": "Round 1",
-          "event": "U15 KK Einliða - U15 KK Einliða C",
-          "type": "singles",
-          "our_players": [
-            "Oskar Yassin Nastasi"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Guðbrandur Gísli Sigurbergsson"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "12"
-        },
-        {
-          "id": "81500d367e7cea1e",
-          "time": "Sat 12/12/2026 9:40 AM",
-          "round": "Round 1",
-          "event": "U15 KK Einliða - U15 KK Einliða D",
-          "type": "singles",
-          "our_players": [
-            "Kjartan Pétur Hannesson"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Benedikt White"
-          ],
-          "opponent_player_teams": [
-            "BH"
-          ],
-          "opponent_team": "BH",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "10"
-        },
-        {
           "id": "b31c0317e1b22339",
           "time": "Sat 12/12/2026 9:40 AM",
           "round": "Round 1",
@@ -3215,6 +3179,80 @@
           ],
           "winner": "side_a",
           "draw": "9"
+        },
+        {
+          "id": "a8e0c3bc6e401ea2",
+          "time": "Sat 12/12/2026 9:40 AM",
+          "round": "Round 1",
+          "event": "U15 KK Einliða - U15 KK Einliða C",
+          "type": "singles",
+          "our_players": [
+            "Oskar Yassin Nastasi"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Guðbrandur Gísli Sigurbergsson"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [
+            [
+              12,
+              15
+            ],
+            [
+              21,
+              20
+            ],
+            [
+              13,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "12"
+        },
+        {
+          "id": "81500d367e7cea1e",
+          "time": "Sat 12/12/2026 9:40 AM",
+          "round": "Round 1",
+          "event": "U15 KK Einliða - U15 KK Einliða D",
+          "type": "singles",
+          "our_players": [
+            "Kjartan Pétur Hannesson"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Benedikt White"
+          ],
+          "opponent_player_teams": [
+            "BH"
+          ],
+          "opponent_team": "BH",
+          "result": "",
+          "result_games": [
+            [
+              13,
+              15
+            ],
+            [
+              15,
+              13
+            ],
+            [
+              3,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "10"
         }
       ]
     },
@@ -5275,30 +5313,6 @@
           "draw": "12"
         },
         {
-          "id": "81500d367e7cea1e",
-          "time": "Sat 12/12/2026 9:40 AM",
-          "round": "Round 1",
-          "event": "U15 KK Einliða - U15 KK Einliða D",
-          "type": "singles",
-          "our_players": [
-            "Benedikt White"
-          ],
-          "our_player_teams": [
-            "BH"
-          ],
-          "opponent_players": [
-            "Kjartan Pétur Hannesson"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "10"
-        },
-        {
           "id": "46cc30b9615b6dc6",
           "time": "Sat 12/12/2026 9:40 AM",
           "round": "Round 1",
@@ -5334,6 +5348,43 @@
           ],
           "winner": "side_b",
           "draw": "8"
+        },
+        {
+          "id": "81500d367e7cea1e",
+          "time": "Sat 12/12/2026 9:40 AM",
+          "round": "Round 1",
+          "event": "U15 KK Einliða - U15 KK Einliða D",
+          "type": "singles",
+          "our_players": [
+            "Benedikt White"
+          ],
+          "our_player_teams": [
+            "BH"
+          ],
+          "opponent_players": [
+            "Kjartan Pétur Hannesson"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              13
+            ],
+            [
+              13,
+              15
+            ],
+            [
+              15,
+              3
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "10"
         }
       ]
     },
@@ -5396,8 +5447,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              6,
+              15
+            ],
+            [
+              6,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "20"
         },
         {
@@ -6994,8 +7054,9 @@
           "opponent_team": "TBR",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "26"
+          "winner": "side_a",
+          "draw": "26",
+          "walkover": true
         },
         {
           "id": "359dc8a778d41dfb",
@@ -7346,30 +7407,6 @@
           "draw": "8"
         },
         {
-          "id": "a8e0c3bc6e401ea2",
-          "time": "Sat 12/12/2026 9:40 AM",
-          "round": "Round 1",
-          "event": "U15 KK Einliða - U15 KK Einliða C",
-          "type": "singles",
-          "our_players": [
-            "Guðbrandur Gísli Sigurbergsson"
-          ],
-          "our_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_players": [
-            "Oskar Yassin Nastasi"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "12"
-        },
-        {
           "id": "5efb149f3d3c1860",
           "time": "Sat 12/12/2026 9:40 AM",
           "round": "Round 1",
@@ -7405,6 +7442,43 @@
           ],
           "winner": "side_b",
           "draw": "10"
+        },
+        {
+          "id": "a8e0c3bc6e401ea2",
+          "time": "Sat 12/12/2026 9:40 AM",
+          "round": "Round 1",
+          "event": "U15 KK Einliða - U15 KK Einliða C",
+          "type": "singles",
+          "our_players": [
+            "Guðbrandur Gísli Sigurbergsson"
+          ],
+          "our_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_players": [
+            "Oskar Yassin Nastasi"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              12
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              15,
+              13
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "12"
         }
       ]
     },
@@ -8424,30 +8498,30 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "matches": "1-0",
+          "games": "2-1",
+          "points": "50-46",
+          "pts": 1
         },
         {
-          "pos": 2,
+          "pos": 3,
           "players": [
             "Oskar Yassin Nastasi"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 0,
+          "played": 1,
           "won": 0,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
+          "lost": 1,
+          "matches": "0-1",
+          "games": "1-2",
+          "points": "46-50",
           "pts": 0
         },
         {
@@ -8468,7 +8542,7 @@
           "pts": 0
         }
       ],
-      "finished": 1
+      "finished": 2
     },
     "10": {
       "name": "U15 KK Einliða - U15 KK Einliða D",
@@ -8480,6 +8554,23 @@
       "standings": [
         {
           "pos": 1,
+          "players": [
+            "Benedikt White"
+          ],
+          "teams": [
+            "BH"
+          ],
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "1-0",
+          "games": "2-1",
+          "points": "43-31",
+          "pts": 1
+        },
+        {
+          "pos": 2,
           "players": [
             "Kristinn Ólafur Hreiðarsson"
           ],
@@ -8496,7 +8587,7 @@
           "pts": 1
         },
         {
-          "pos": 2,
+          "pos": 3,
           "players": [
             "Einar Máni Guðnason"
           ],
@@ -8513,41 +8604,7 @@
           "pts": 0
         },
         {
-          "pos": 2,
-          "players": [
-            "Kjartan Pétur Hannesson"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 2,
-          "players": [
-            "Benedikt White"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 5,
+          "pos": 4,
           "players": [
             "Gunnar Georg Kristjánsson"
           ],
@@ -8562,9 +8619,26 @@
           "games": "1-2",
           "points": "34-43",
           "pts": 0
+        },
+        {
+          "pos": 5,
+          "players": [
+            "Kjartan Pétur Hannesson"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "0-1",
+          "games": "1-2",
+          "points": "31-43",
+          "pts": 0
         }
       ],
-      "finished": 1
+      "finished": 2
     },
     "8": {
       "name": "U15 KK Einliða - U15 KK Einliða E",
@@ -9442,14 +9516,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 1,
+          "won": 1,
           "drawn": 0,
           "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-12",
+          "pts": 1
         },
         {
           "pos": 3,
@@ -9459,17 +9533,17 @@
           "teams": [
             "Hamar"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "11-30",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "0-4",
+          "points": "23-60",
           "pts": 0
         }
       ],
-      "finished": 1
+      "finished": 2
     },
     "24": {
       "name": "U13 KVK Einliða - U13 KVK Einliða E",
@@ -9657,23 +9731,6 @@
         {
           "pos": 1,
           "players": [
-            "Aldís Davíðsdóttir"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
-          "players": [
             "Lóa Sindradóttir"
           ],
           "teams": [
@@ -9687,9 +9744,26 @@
           "games": "0-0",
           "points": "0-0",
           "pts": 0
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Aldís Davíðsdóttir"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "0-0",
+          "games": "0-0",
+          "points": "0-0",
+          "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 3
     },
     "27": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða C",
