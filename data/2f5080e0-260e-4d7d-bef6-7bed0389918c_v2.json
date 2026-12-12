@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T12:45:42.286254+00:00",
-  "last_changed": "Saturday, December 12, 2026 12:44 PM GMT",
+  "last_updated": "2026-12-12T12:50:32.169459+00:00",
+  "last_changed": "Saturday, December 12, 2026 12:48 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -1629,30 +1629,6 @@
           "draw": "29"
         },
         {
-          "id": "e441c0148378aa69",
-          "time": "Sat 12/12/2026 12:20 PM",
-          "round": "Round 1",
-          "event": "U17 KK Einliða - U17 KK Einliða C",
-          "type": "singles",
-          "our_players": [
-            "Bragi Sumarliði M. Eliassen"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Egill Orri Ström Ólafsson"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "15"
-        },
-        {
           "id": "dde01a17e1261942",
           "time": "Sat 12/12/2026 12:20 PM",
           "round": "Round 1",
@@ -1684,6 +1660,30 @@
           ],
           "winner": "side_a",
           "draw": "16"
+        },
+        {
+          "id": "e441c0148378aa69",
+          "time": "Sat 12/12/2026 12:20 PM",
+          "round": "Round 1",
+          "event": "U17 KK Einliða - U17 KK Einliða C",
+          "type": "singles",
+          "our_players": [
+            "Bragi Sumarliði M. Eliassen"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Egill Orri Ström Ólafsson"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [],
+          "winner": null,
+          "draw": "15"
         },
         {
           "id": "8ec72ad8d2ab2d0a",
@@ -1801,8 +1801,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              11
+            ]
+          ],
+          "winner": "side_a",
           "draw": "29"
         },
         {
@@ -2024,6 +2033,31 @@
           "draw": "7"
         },
         {
+          "id": "304ab0f3ad4064d4",
+          "time": "Sat 12/12/2026 1:20 PM",
+          "round": "Round 2",
+          "event": "U17 KK Einliða - U17 KK Einliða C",
+          "type": "singles",
+          "our_players": [
+            "Helgi Steinar Heiðarsson"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Bragi Sumarliði M. Eliassen"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [],
+          "winner": "side_b",
+          "draw": "15",
+          "walkover": true
+        },
+        {
           "id": "b53ebf85f73a633b",
           "time": "Sat 12/12/2026 1:20 PM",
           "round": "Round 1",
@@ -2094,31 +2128,6 @@
           "result_games": [],
           "winner": null,
           "draw": "14"
-        },
-        {
-          "id": "304ab0f3ad4064d4",
-          "time": "Sat 12/12/2026 1:20 PM",
-          "round": "Round 2",
-          "event": "U17 KK Einliða - U17 KK Einliða C",
-          "type": "singles",
-          "our_players": [
-            "Helgi Steinar Heiðarsson"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Bragi Sumarliði M. Eliassen"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": "side_b",
-          "draw": "15",
-          "walkover": true
         },
         {
           "id": "53caf5d3b1e9f98e",
@@ -2557,6 +2566,31 @@
           "walkover": true
         },
         {
+          "id": "5128edf2c8236033",
+          "time": "Sat 12/12/2026 2:20 PM",
+          "round": "Round 3",
+          "event": "U17 KK Einliða - U17 KK Einliða C",
+          "type": "singles",
+          "our_players": [
+            "Helgi Steinar Heiðarsson"
+          ],
+          "our_player_teams": [
+            "TBR"
+          ],
+          "opponent_players": [
+            "Egill Orri Ström Ólafsson"
+          ],
+          "opponent_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_team": "Afturelding",
+          "result": "",
+          "result_games": [],
+          "winner": "side_b",
+          "draw": "15",
+          "walkover": true
+        },
+        {
           "id": "3d2b22f575619f1f",
           "time": "Sat 12/12/2026 2:20 PM",
           "round": "Round 2",
@@ -2699,31 +2733,6 @@
           "result_games": [],
           "winner": null,
           "draw": "14"
-        },
-        {
-          "id": "5128edf2c8236033",
-          "time": "Sat 12/12/2026 2:20 PM",
-          "round": "Round 3",
-          "event": "U17 KK Einliða - U17 KK Einliða C",
-          "type": "singles",
-          "our_players": [
-            "Helgi Steinar Heiðarsson"
-          ],
-          "our_player_teams": [
-            "TBR"
-          ],
-          "opponent_players": [
-            "Egill Orri Ström Ólafsson"
-          ],
-          "opponent_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_team": "Afturelding",
-          "result": "",
-          "result_games": [],
-          "winner": "side_b",
-          "draw": "15",
-          "walkover": true
         },
         {
           "id": "afe959cb30420be3",
@@ -4885,30 +4894,6 @@
           "draw": "29"
         },
         {
-          "id": "f98034076fcf2969",
-          "time": "Sat 12/12/2026 12:20 PM",
-          "round": "Round 1",
-          "event": "U17 KK Einliða - U17 KK Einliða A",
-          "type": "singles",
-          "our_players": [
-            "Aron Snær Kjartansson"
-          ],
-          "our_player_teams": [
-            "BH"
-          ],
-          "opponent_players": [
-            "Vilhjálmur Haukur Leifs Roe"
-          ],
-          "opponent_player_teams": [
-            "Hamar"
-          ],
-          "opponent_team": "Hamar",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "13"
-        },
-        {
           "id": "48ec0b9194786dd9",
           "time": "Sat 12/12/2026 12:20 PM",
           "round": "Round 1",
@@ -5008,6 +4993,30 @@
           "draw": "10"
         },
         {
+          "id": "f98034076fcf2969",
+          "time": "Sat 12/12/2026 12:20 PM",
+          "round": "Round 1",
+          "event": "U17 KK Einliða - U17 KK Einliða A",
+          "type": "singles",
+          "our_players": [
+            "Aron Snær Kjartansson"
+          ],
+          "our_player_teams": [
+            "BH"
+          ],
+          "opponent_players": [
+            "Vilhjálmur Haukur Leifs Roe"
+          ],
+          "opponent_player_teams": [
+            "Hamar"
+          ],
+          "opponent_team": "Hamar",
+          "result": "",
+          "result_games": [],
+          "winner": null,
+          "draw": "13"
+        },
+        {
           "id": "8ec72ad8d2ab2d0a",
           "time": "Sat 12/12/2026 12:40 PM",
           "round": "Round 5",
@@ -5051,8 +5060,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              4,
+              15
+            ],
+            [
+              11,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "29"
         },
         {
@@ -8023,30 +8041,6 @@
           "draw": "14"
         },
         {
-          "id": "e441c0148378aa69",
-          "time": "Sat 12/12/2026 12:20 PM",
-          "round": "Round 1",
-          "event": "U17 KK Einliða - U17 KK Einliða C",
-          "type": "singles",
-          "our_players": [
-            "Egill Orri Ström Ólafsson"
-          ],
-          "our_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_players": [
-            "Bragi Sumarliði M. Eliassen"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "15"
-        },
-        {
           "id": "c46ce51c197977cf",
           "time": "Sat 12/12/2026 12:20 PM",
           "round": "Round 4",
@@ -8078,6 +8072,30 @@
           ],
           "winner": "side_b",
           "draw": "10"
+        },
+        {
+          "id": "e441c0148378aa69",
+          "time": "Sat 12/12/2026 12:20 PM",
+          "round": "Round 1",
+          "event": "U17 KK Einliða - U17 KK Einliða C",
+          "type": "singles",
+          "our_players": [
+            "Egill Orri Ström Ólafsson"
+          ],
+          "our_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_players": [
+            "Bragi Sumarliði M. Eliassen"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [],
+          "winner": null,
+          "draw": "15"
         },
         {
           "id": "f53ced26b5a24051",
@@ -8393,6 +8411,31 @@
           "draw": "28"
         },
         {
+          "id": "5128edf2c8236033",
+          "time": "Sat 12/12/2026 2:20 PM",
+          "round": "Round 3",
+          "event": "U17 KK Einliða - U17 KK Einliða C",
+          "type": "singles",
+          "our_players": [
+            "Egill Orri Ström Ólafsson"
+          ],
+          "our_player_teams": [
+            "Afturelding"
+          ],
+          "opponent_players": [
+            "Helgi Steinar Heiðarsson"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [],
+          "winner": "side_a",
+          "draw": "15",
+          "walkover": true
+        },
+        {
           "id": "a9c7793e4249b6f5",
           "time": "Sat 12/12/2026 2:20 PM",
           "round": "Round 2",
@@ -8463,31 +8506,6 @@
           "result_games": [],
           "winner": null,
           "draw": "14"
-        },
-        {
-          "id": "5128edf2c8236033",
-          "time": "Sat 12/12/2026 2:20 PM",
-          "round": "Round 3",
-          "event": "U17 KK Einliða - U17 KK Einliða C",
-          "type": "singles",
-          "our_players": [
-            "Egill Orri Ström Ólafsson"
-          ],
-          "our_player_teams": [
-            "Afturelding"
-          ],
-          "opponent_players": [
-            "Helgi Steinar Heiðarsson"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": "side_a",
-          "draw": "15",
-          "walkover": true
         },
         {
           "id": "80e821c19b866d65",
@@ -11382,6 +11400,23 @@
         {
           "pos": 1,
           "players": [
+            "Emilía Ebba Björnsdóttir"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "30-15",
+          "pts": 1
+        },
+        {
+          "pos": 2,
+          "players": [
             "Margrét Birta Snorradóttir"
           ],
           "teams": [
@@ -11397,7 +11432,7 @@
           "pts": 1
         },
         {
-          "pos": 2,
+          "pos": 3,
           "players": [
             "Hafdís Sara Bragadóttir"
           ],
@@ -11414,41 +11449,7 @@
           "pts": 0
         },
         {
-          "pos": 2,
-          "players": [
-            "Erla Kristín Hallsdóttir"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 2,
-          "players": [
-            "Emilía Ebba Björnsdóttir"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 5,
+          "pos": 4,
           "players": [
             "Emilíanna Katrín Eysteinsdóttir"
           ],
@@ -11463,9 +11464,26 @@
           "games": "0-2",
           "points": "23-30",
           "pts": 0
+        },
+        {
+          "pos": 5,
+          "players": [
+            "Erla Kristín Hallsdóttir"
+          ],
+          "teams": [
+            "BH"
+          ],
+          "played": 1,
+          "won": 0,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "0-1",
+          "games": "0-2",
+          "points": "15-30",
+          "pts": 0
         }
       ],
-      "finished": 1
+      "finished": 2
     }
   }
 }
