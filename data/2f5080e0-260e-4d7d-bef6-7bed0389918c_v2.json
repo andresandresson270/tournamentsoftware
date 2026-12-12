@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T13:40:30.017453+00:00",
-  "last_changed": "Saturday, December 12, 2026 1:36 PM GMT",
+  "last_updated": "2026-12-12T13:45:31.102985+00:00",
+  "last_changed": "Saturday, December 12, 2026 1:45 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -2230,8 +2230,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              16,
+              14
+            ],
+            [
+              15,
+              7
+            ]
+          ],
+          "winner": "side_a",
           "draw": "14"
         },
         {
@@ -2254,8 +2263,21 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              16,
+              14
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              15,
+              12
+            ]
+          ],
+          "winner": "side_a",
           "draw": "14"
         },
         {
@@ -2278,8 +2300,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              17,
+              15
+            ],
+            [
+              15,
+              11
+            ]
+          ],
+          "winner": "side_a",
           "draw": "27"
         },
         {
@@ -2302,8 +2333,21 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              13,
+              15
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              9
+            ]
+          ],
+          "winner": "side_a",
           "draw": "27"
         },
         {
@@ -2326,8 +2370,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              11
+            ]
+          ],
+          "winner": "side_a",
           "draw": "29"
         },
         {
@@ -5390,78 +5443,6 @@
           "draw": "28"
         },
         {
-          "id": "80b0fde88e6c2763",
-          "time": "Sat 12/12/2026 1:20 PM",
-          "round": "Round 2",
-          "event": "U17 KK Einliða - U17 KK Einliða A",
-          "type": "singles",
-          "our_players": [
-            "Erik Valur Kjartansson"
-          ],
-          "our_player_teams": [
-            "BH"
-          ],
-          "opponent_players": [
-            "Aron Snær Kjartansson"
-          ],
-          "opponent_player_teams": [
-            "BH"
-          ],
-          "opponent_team": "BH",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "13"
-        },
-        {
-          "id": "784a8fbf268d823e",
-          "time": "Sat 12/12/2026 1:20 PM",
-          "round": "Round 2",
-          "event": "U17 KK Einliða - U17 KK Einliða A",
-          "type": "singles",
-          "our_players": [
-            "Hilmar Karl Kristjánsson"
-          ],
-          "our_player_teams": [
-            "BH"
-          ],
-          "opponent_players": [
-            "Vilhjálmur Haukur Leifs Roe"
-          ],
-          "opponent_player_teams": [
-            "Hamar"
-          ],
-          "opponent_team": "Hamar",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "13"
-        },
-        {
-          "id": "f2cd05183651b124",
-          "time": "Sat 12/12/2026 1:20 PM",
-          "round": "Round 2",
-          "event": "U17 KK Einliða - U17 KK Einliða B",
-          "type": "singles",
-          "our_players": [
-            "Sölvi Leó Sigfússon"
-          ],
-          "our_player_teams": [
-            "BH"
-          ],
-          "opponent_players": [
-            "Minh Cong Le"
-          ],
-          "opponent_player_teams": [
-            "TBR"
-          ],
-          "opponent_team": "TBR",
-          "result": "",
-          "result_games": [],
-          "winner": null,
-          "draw": "14"
-        },
-        {
           "id": "69ef0fbff86cd89c",
           "time": "Sat 12/12/2026 1:20 PM",
           "round": "Round 2",
@@ -5495,6 +5476,113 @@
           "draw": "29"
         },
         {
+          "id": "80b0fde88e6c2763",
+          "time": "Sat 12/12/2026 1:20 PM",
+          "round": "Round 2",
+          "event": "U17 KK Einliða - U17 KK Einliða A",
+          "type": "singles",
+          "our_players": [
+            "Erik Valur Kjartansson"
+          ],
+          "our_player_teams": [
+            "BH"
+          ],
+          "opponent_players": [
+            "Aron Snær Kjartansson"
+          ],
+          "opponent_player_teams": [
+            "BH"
+          ],
+          "opponent_team": "BH",
+          "result": "",
+          "result_games": [
+            [
+              16,
+              14
+            ],
+            [
+              15,
+              10
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "13"
+        },
+        {
+          "id": "784a8fbf268d823e",
+          "time": "Sat 12/12/2026 1:20 PM",
+          "round": "Round 2",
+          "event": "U17 KK Einliða - U17 KK Einliða A",
+          "type": "singles",
+          "our_players": [
+            "Hilmar Karl Kristjánsson"
+          ],
+          "our_player_teams": [
+            "BH"
+          ],
+          "opponent_players": [
+            "Vilhjálmur Haukur Leifs Roe"
+          ],
+          "opponent_player_teams": [
+            "Hamar"
+          ],
+          "opponent_team": "Hamar",
+          "result": "",
+          "result_games": [
+            [
+              15,
+              11
+            ],
+            [
+              5,
+              15
+            ],
+            [
+              16,
+              14
+            ]
+          ],
+          "winner": "side_a",
+          "draw": "13"
+        },
+        {
+          "id": "f2cd05183651b124",
+          "time": "Sat 12/12/2026 1:20 PM",
+          "round": "Round 2",
+          "event": "U17 KK Einliða - U17 KK Einliða B",
+          "type": "singles",
+          "our_players": [
+            "Sölvi Leó Sigfússon"
+          ],
+          "our_player_teams": [
+            "BH"
+          ],
+          "opponent_players": [
+            "Minh Cong Le"
+          ],
+          "opponent_player_teams": [
+            "TBR"
+          ],
+          "opponent_team": "TBR",
+          "result": "",
+          "result_games": [
+            [
+              14,
+              16
+            ],
+            [
+              15,
+              11
+            ],
+            [
+              12,
+              15
+            ]
+          ],
+          "winner": "side_b",
+          "draw": "14"
+        },
+        {
           "id": "8e5b3c1aa46289a4",
           "time": "Sat 12/12/2026 1:20 PM",
           "round": "Round 2",
@@ -5514,8 +5602,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              6,
+              15
+            ],
+            [
+              11,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "29"
         },
         {
@@ -7218,8 +7315,21 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              11,
+              15
+            ],
+            [
+              15,
+              5
+            ],
+            [
+              14,
+              16
+            ]
+          ],
+          "winner": "side_b",
           "draw": "13"
         },
         {
@@ -8562,8 +8672,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              14,
+              16
+            ],
+            [
+              7,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "14"
         },
         {
@@ -8586,8 +8705,21 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              13
+            ],
+            [
+              4,
+              15
+            ],
+            [
+              9,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "27"
         },
         {
@@ -10478,7 +10610,24 @@
         {
           "pos": 1,
           "players": [
-            "Aron Snær Kjartansson"
+            "Erik Valur Kjartansson"
+          ],
+          "teams": [
+            "BH"
+          ],
+          "played": 1,
+          "won": 1,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "1-0",
+          "games": "2-0",
+          "points": "31-24",
+          "pts": 1
+        },
+        {
+          "pos": 2,
+          "players": [
+            "Hilmar Karl Kristjánsson"
           ],
           "teams": [
             "BH"
@@ -10489,42 +10638,25 @@
           "lost": 0,
           "matches": "1-0",
           "games": "2-1",
-          "points": "43-32",
+          "points": "36-40",
           "pts": 1
         },
         {
-          "pos": 2,
+          "pos": 3,
           "players": [
-            "Erik Valur Kjartansson"
+            "Aron Snær Kjartansson"
           ],
           "teams": [
             "BH"
           ],
-          "played": 0,
-          "won": 0,
+          "played": 2,
+          "won": 1,
           "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 2,
-          "players": [
-            "Hilmar Karl Kristjánsson"
-          ],
-          "teams": [
-            "BH"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
+          "lost": 1,
+          "matches": "1-1",
+          "games": "2-3",
+          "points": "67-63",
+          "pts": 1
         },
         {
           "pos": 4,
@@ -10534,13 +10666,13 @@
           "teams": [
             "Hamar"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "1-2",
-          "points": "32-43",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "2-4",
+          "points": "72-79",
           "pts": 0
         },
         {
@@ -10561,7 +10693,7 @@
           "pts": 0
         }
       ],
-      "finished": 5
+      "finished": 7
     },
     "14": {
       "name": "U17 KK Einliða - U17 KK Einliða B",
@@ -10579,14 +10711,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 1,
+          "played": 2,
+          "won": 2,
           "drawn": 0,
           "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "30-20",
-          "pts": 1
+          "matches": "2-0",
+          "games": "4-1",
+          "points": "72-61",
+          "pts": 2
         },
         {
           "pos": 2,
@@ -10596,51 +10728,51 @@
           "teams": [
             "BH"
           ],
-          "played": 1,
+          "played": 2,
           "won": 1,
           "drawn": 0,
-          "lost": 0,
-          "matches": "1-0",
-          "games": "2-0",
-          "points": "36-30",
+          "lost": 1,
+          "matches": "1-1",
+          "games": "3-2",
+          "points": "77-72",
           "pts": 1
         },
         {
           "pos": 3,
-          "players": [
-            "Björn Helgi Þórarinsson"
-          ],
-          "teams": [
-            "Afturelding"
-          ],
-          "played": 1,
-          "won": 0,
-          "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "30-36",
-          "pts": 0
-        },
-        {
-          "pos": 4,
           "players": [
             "Christian Stefán Hover"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 0,
+          "played": 2,
+          "won": 1,
           "drawn": 0,
           "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "20-30",
+          "matches": "1-1",
+          "games": "2-2",
+          "points": "51-51",
+          "pts": 1
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Björn Helgi Þórarinsson"
+          ],
+          "teams": [
+            "Afturelding"
+          ],
+          "played": 2,
+          "won": 0,
+          "drawn": 0,
+          "lost": 2,
+          "matches": "0-2",
+          "games": "0-4",
+          "points": "51-67",
           "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 4
     },
     "15": {
       "name": "U17 KK Einliða - U17 KK Einliða C",
@@ -11526,7 +11658,7 @@
         {
           "pos": 1,
           "players": [
-            "Guðný Lára Gunnarsdóttir"
+            "Susanna Nguyen"
           ],
           "teams": [
             "TBR"
@@ -11537,7 +11669,7 @@
           "lost": 0,
           "matches": "1-0",
           "games": "2-0",
-          "points": "31-23",
+          "points": "32-26",
           "pts": 1
         },
         {
@@ -11560,36 +11692,36 @@
         {
           "pos": 3,
           "players": [
-            "Susanna Nguyen"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 4,
-          "players": [
             "Hanna Lilja M. Atladóttir"
           ],
           "teams": [
             "TBR"
           ],
-          "played": 1,
-          "won": 0,
+          "played": 2,
+          "won": 1,
           "drawn": 0,
           "lost": 1,
-          "matches": "0-1",
-          "games": "1-2",
-          "points": "38-41",
-          "pts": 0
+          "matches": "1-1",
+          "games": "3-3",
+          "points": "81-69",
+          "pts": 1
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Guðný Lára Gunnarsdóttir"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "1-1",
+          "games": "2-2",
+          "points": "57-55",
+          "pts": 1
         },
         {
           "pos": 5,
@@ -11599,17 +11731,17 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "23-31",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "1-4",
+          "points": "51-74",
           "pts": 0
         }
       ],
-      "finished": 2
+      "finished": 4
     },
     "28": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða D",
@@ -11735,6 +11867,23 @@
         {
           "pos": 3,
           "players": [
+            "Emilíanna Katrín Eysteinsdóttir"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 2,
+          "won": 1,
+          "drawn": 0,
+          "lost": 1,
+          "matches": "1-1",
+          "games": "2-2",
+          "points": "53-47",
+          "pts": 1
+        },
+        {
+          "pos": 4,
+          "players": [
             "Hafdís Sara Bragadóttir"
           ],
           "teams": [
@@ -11750,23 +11899,6 @@
           "pts": 0
         },
         {
-          "pos": 4,
-          "players": [
-            "Emilíanna Katrín Eysteinsdóttir"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 1,
-          "won": 0,
-          "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "23-30",
-          "pts": 0
-        },
-        {
           "pos": 5,
           "players": [
             "Erla Kristín Hallsdóttir"
@@ -11774,17 +11906,17 @@
           "teams": [
             "BH"
           ],
-          "played": 1,
+          "played": 2,
           "won": 0,
           "drawn": 0,
-          "lost": 1,
-          "matches": "0-1",
-          "games": "0-2",
-          "points": "15-30",
+          "lost": 2,
+          "matches": "0-2",
+          "games": "0-4",
+          "points": "32-60",
           "pts": 0
         }
       ],
-      "finished": 3
+      "finished": 4
     }
   }
 }
