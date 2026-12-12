@@ -1,7 +1,9 @@
 {
-  "last_updated": "2026-12-12T15:35:26.058878+00:00",
-  "last_changed": "Saturday, December 12, 2026 3:34 PM GMT",
-  "complete_days": [],
+  "last_updated": "2026-12-12T15:45:32.367710+00:00",
+  "last_changed": "Saturday, December 12, 2026 3:40 PM GMT",
+  "complete_days": [
+    "20261212"
+  ],
   "teams": {
     "TBR": {
       "players": [
@@ -3695,8 +3697,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              8
+            ],
+            [
+              17,
+              15
+            ]
+          ],
+          "winner": "side_a",
           "draw": "27"
         },
         {
@@ -6660,8 +6671,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              8,
+              15
+            ],
+            [
+              15,
+              17
+            ]
+          ],
+          "winner": "side_b",
           "draw": "27"
         },
         {
@@ -12301,14 +12321,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 3,
-          "won": 2,
+          "played": 4,
+          "won": 3,
           "drawn": 0,
           "lost": 1,
-          "matches": "2-1",
-          "games": "4-3",
-          "points": "101-96",
-          "pts": 2
+          "matches": "3-1",
+          "games": "6-3",
+          "points": "133-119",
+          "pts": 3
         },
         {
           "pos": 3,
@@ -12318,13 +12338,13 @@
           "teams": [
             "BH"
           ],
-          "played": 3,
+          "played": 4,
           "won": 2,
           "drawn": 0,
-          "lost": 1,
-          "matches": "2-1",
-          "games": "4-3",
-          "points": "85-89",
+          "lost": 2,
+          "matches": "2-2",
+          "games": "4-5",
+          "points": "108-121",
           "pts": 2
         },
         {
@@ -12362,7 +12382,7 @@
           "pts": 0
         }
       ],
-      "finished": 9
+      "finished": 10
     },
     "28": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða D",
