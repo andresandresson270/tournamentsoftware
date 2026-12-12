@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T15:30:39.582552+00:00",
-  "last_changed": "Saturday, December 12, 2026 3:28 PM GMT",
+  "last_updated": "2026-12-12T15:35:26.058878+00:00",
+  "last_changed": "Saturday, December 12, 2026 3:34 PM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -3596,8 +3596,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              9,
+              15
+            ],
+            [
+              9,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "29"
         },
         {
@@ -3620,8 +3629,17 @@
           ],
           "opponent_team": "BH",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              6,
+              15
+            ],
+            [
+              1,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "29"
         },
         {
@@ -3644,8 +3662,17 @@
           ],
           "opponent_team": "Afturelding",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              4
+            ],
+            [
+              15,
+              6
+            ]
+          ],
+          "winner": "side_a",
           "draw": "27"
         },
         {
@@ -6567,8 +6594,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              9
+            ],
+            [
+              15,
+              9
+            ]
+          ],
+          "winner": "side_a",
           "draw": "29"
         },
         {
@@ -6591,8 +6627,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              15,
+              6
+            ],
+            [
+              15,
+              1
+            ]
+          ],
+          "winner": "side_a",
           "draw": "29"
         },
         {
@@ -9575,8 +9620,17 @@
           ],
           "opponent_team": "TBR",
           "result": "",
-          "result_games": [],
-          "winner": null,
+          "result_games": [
+            [
+              4,
+              15
+            ],
+            [
+              6,
+              15
+            ]
+          ],
+          "winner": "side_b",
           "draw": "27"
         },
         {
@@ -12230,14 +12284,14 @@
           "teams": [
             "TBR"
           ],
-          "played": 3,
-          "won": 3,
+          "played": 4,
+          "won": 4,
           "drawn": 0,
           "lost": 0,
-          "matches": "3-0",
-          "games": "6-0",
-          "points": "92-52",
-          "pts": 3
+          "matches": "4-0",
+          "games": "8-0",
+          "points": "122-62",
+          "pts": 4
         },
         {
           "pos": 2,
@@ -12298,17 +12352,17 @@
           "teams": [
             "Afturelding"
           ],
-          "played": 3,
+          "played": 4,
           "won": 0,
           "drawn": 0,
-          "lost": 3,
-          "matches": "0-3",
-          "games": "1-6",
-          "points": "72-104",
+          "lost": 4,
+          "matches": "0-4",
+          "games": "1-8",
+          "points": "82-134",
           "pts": 0
         }
       ],
-      "finished": 8
+      "finished": 9
     },
     "28": {
       "name": "U15/U17 KVK Einliða - U15/U17 KVK Einliða D",
@@ -12405,14 +12459,14 @@
           "teams": [
             "BH"
           ],
-          "played": 3,
-          "won": 3,
+          "played": 4,
+          "won": 4,
           "drawn": 0,
           "lost": 0,
-          "matches": "3-0",
-          "games": "6-0",
-          "points": "90-51",
-          "pts": 3
+          "matches": "4-0",
+          "games": "8-0",
+          "points": "120-58",
+          "pts": 4
         },
         {
           "pos": 2,
@@ -12422,14 +12476,14 @@
           "teams": [
             "BH"
           ],
-          "played": 3,
-          "won": 2,
+          "played": 4,
+          "won": 3,
           "drawn": 0,
           "lost": 1,
-          "matches": "2-1",
-          "games": "4-2",
-          "points": "84-49",
-          "pts": 2
+          "matches": "3-1",
+          "games": "6-2",
+          "points": "114-67",
+          "pts": 3
         },
         {
           "pos": 3,
@@ -12439,13 +12493,13 @@
           "teams": [
             "TBR"
           ],
-          "played": 3,
+          "played": 4,
           "won": 2,
           "drawn": 0,
-          "lost": 1,
-          "matches": "2-1",
-          "games": "4-2",
-          "points": "83-65",
+          "lost": 2,
+          "matches": "2-2",
+          "games": "4-4",
+          "points": "101-95",
           "pts": 2
         },
         {
@@ -12456,13 +12510,13 @@
           "teams": [
             "TBR"
           ],
-          "played": 3,
+          "played": 4,
           "won": 1,
           "drawn": 0,
-          "lost": 2,
-          "matches": "1-2",
-          "games": "2-4",
-          "points": "60-75",
+          "lost": 3,
+          "matches": "1-3",
+          "games": "2-6",
+          "points": "67-105",
           "pts": 1
         },
         {
@@ -12483,7 +12537,7 @@
           "pts": 0
         }
       ],
-      "finished": 8
+      "finished": 10
     }
   }
 }
