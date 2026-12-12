@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11T16:55:13.213974+00:00",
-  "last_changed": "Friday, December 11, 2026 2:45 PM GMT",
+  "last_updated": "2026-12-12T08:30:44.605942+00:00",
+  "last_changed": "Saturday, December 12, 2026 8:29 AM GMT",
   "complete_days": [],
   "teams": {
     "TBR": {
@@ -973,8 +973,9 @@
           "opponent_team": "BH",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "13"
+          "winner": "side_b",
+          "draw": "13",
+          "walkover": true
         },
         {
           "id": "4181c3f662dc3b51",
@@ -1501,8 +1502,9 @@
           "opponent_team": "BH",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "11"
+          "winner": "side_b",
+          "draw": "11",
+          "walkover": true
         },
         {
           "id": "b53ebf85f73a633b",
@@ -1909,8 +1911,9 @@
           "opponent_team": "TBR",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "11"
+          "winner": "side_a",
+          "draw": "11",
+          "walkover": true
         },
         {
           "id": "2400289f5e1a2086",
@@ -1957,8 +1960,9 @@
           "opponent_team": "Hamar",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "13"
+          "winner": "side_b",
+          "draw": "13",
+          "walkover": true
         },
         {
           "id": "4ed6daf3a4954763",
@@ -2293,8 +2297,9 @@
           "opponent_team": "BH",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "13"
+          "winner": "side_b",
+          "draw": "13",
+          "walkover": true
         },
         {
           "id": "e119017ebd26d20d",
@@ -2389,8 +2394,9 @@
           "opponent_team": "TBR",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "11"
+          "winner": "side_b",
+          "draw": "11",
+          "walkover": true
         },
         {
           "id": "80e821c19b866d65",
@@ -2557,8 +2563,9 @@
           "opponent_team": "BH",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "13"
+          "winner": "side_b",
+          "draw": "13",
+          "walkover": true
         },
         {
           "id": "810f79e30a474996",
@@ -3768,8 +3775,9 @@
           "opponent_team": "TBR",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "13"
+          "winner": "side_a",
+          "draw": "13",
+          "walkover": true
         },
         {
           "id": "f98034076fcf2969",
@@ -4080,8 +4088,9 @@
           "opponent_team": "TBR",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "11"
+          "winner": "side_a",
+          "draw": "11",
+          "walkover": true
         },
         {
           "id": "80b0fde88e6c2763",
@@ -4512,8 +4521,9 @@
           "opponent_team": "TBR",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "13"
+          "winner": "side_a",
+          "draw": "13",
+          "walkover": true
         },
         {
           "id": "e6df49860b7b0b3f",
@@ -4632,8 +4642,9 @@
           "opponent_team": "TBR",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "13"
+          "winner": "side_a",
+          "draw": "13",
+          "walkover": true
         },
         {
           "id": "1f944ebf5b05d52b",
@@ -5561,8 +5572,9 @@
           "opponent_team": "TBR",
           "result": "",
           "result_games": [],
-          "winner": null,
-          "draw": "13"
+          "winner": "side_a",
+          "draw": "13",
+          "walkover": true
         },
         {
           "id": "1f944ebf5b05d52b",
@@ -7877,23 +7889,6 @@
         {
           "pos": 1,
           "players": [
-            "Knútur Emanuelle"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
-          "players": [
             "Kári Bjarni Kristjánsson"
           ],
           "teams": [
@@ -7924,9 +7919,26 @@
           "games": "0-0",
           "points": "0-0",
           "pts": 0
+        },
+        {
+          "pos": 4,
+          "players": [
+            "Knútur Emanuelle"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "0-0",
+          "games": "0-0",
+          "points": "0-0",
+          "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 3
     },
     "12": {
       "name": "U15 KK Einliða - U15 KK Einliða C",
@@ -8306,23 +8318,6 @@
         {
           "pos": 1,
           "players": [
-            "Fayiz Khan"
-          ],
-          "teams": [
-            "TBR"
-          ],
-          "played": 0,
-          "won": 0,
-          "drawn": 0,
-          "lost": 0,
-          "matches": "0-0",
-          "games": "0-0",
-          "points": "0-0",
-          "pts": 0
-        },
-        {
-          "pos": 1,
-          "players": [
             "Vilhjálmur Haukur Leifs Roe"
           ],
           "teams": [
@@ -8336,9 +8331,26 @@
           "games": "0-0",
           "points": "0-0",
           "pts": 0
+        },
+        {
+          "pos": 5,
+          "players": [
+            "Fayiz Khan"
+          ],
+          "teams": [
+            "TBR"
+          ],
+          "played": 0,
+          "won": 0,
+          "drawn": 0,
+          "lost": 0,
+          "matches": "0-0",
+          "games": "0-0",
+          "points": "0-0",
+          "pts": 0
         }
       ],
-      "finished": 0
+      "finished": 4
     },
     "14": {
       "name": "U17 KK Einliða - U17 KK Einliða B",
